@@ -14,9 +14,8 @@
 | 4 | Isabella Nossa Orjuela | 20251020097 |
 | 5 | Luna Alejandra Sandoval Rodríguez | 20241020053 |
 
-### Team Leader
 
-*Luna Alejandra Sandoval Rodríguez - 20241020053*
+### **Team Leader:** Luna Alejandra Sandoval Rodríguez - 20241020053
 ---
 
 ## Team Rules
