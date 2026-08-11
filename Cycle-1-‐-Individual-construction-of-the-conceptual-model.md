@@ -8,7 +8,7 @@ The following diagrams represent the individual conceptual model developed by ea
 <img width="1681" height="1312" alt="PetAdoption Class diagram (1)" src="https://github.com/user-attachments/assets/38d08223-7012-4d08-985c-82ac6f47b051" />
 
 ### Ardila Duran Camilo Andres
-<img width="1026" height="1059" alt="image" src="https://github.com/user-attachments/assets/716d55ee-3360-4b34-ae9f-a801ff48488f" />
+<img width="1310" height="941" alt="image" src="https://github.com/user-attachments/assets/e3117bfa-09ab-4a8c-8e59-d0926da66d52" />
 
 ### Escobar Barrios Alejandro
 <img width="1026" height="969" alt="image" src="https://github.com/user-attachments/assets/6c4d1819-6873-4e55-a639-c50ec8e0dc27" />
