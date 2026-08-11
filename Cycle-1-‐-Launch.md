@@ -10,12 +10,12 @@
 |---|---|---|
 | 1 | Ardila Duran Camilo Andres | 20242020210 |
 | 2 | Escobar Barrios Alejandro | 20251020094 |
-| 3 | Anggel Felipe Leal Rivera | 202410200221 |
-| 4 | Isabella Nossa Orjuela | 20251020097 |
-| 5 | Luna Alejandra Sandoval Rodríguez | 20241020053 |
+| 3 | Leal Rivera Anggel Felipe  | 202410200221 |
+| 4 | Nossa Orjuela Isabella | 20251020097 |
+| 5 | Sandoval Rodríguez Luna Alejandra | 20241020053 |
 
 
-### **Team Leader:** Luna Alejandra Sandoval Rodríguez - 20241020053
+### **Team Leader:** Sandoval Rodríguez Luna Alejandra
 ---
 
 ## Team Rules
