@@ -31,7 +31,7 @@ The following diagrams represent the individual conceptual model developed after
 
 <img width="1080" height="1319" alt="WhatsApp Image 2026-08-10 at 10 15 50 PM" src="https://github.com/user-attachments/assets/a6bfb8ed-9c2a-4416-82ee-692bc6d54c46" />
 
-### Consolidated conceptual model 
+## Consolidated conceptual model 
 
 <img width="1595" height="1215" alt="image" src="https://github.com/user-attachments/assets/1da1e87a-5866-4de4-80bd-65182f302b6d" />
 
