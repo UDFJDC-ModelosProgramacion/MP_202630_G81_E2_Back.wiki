@@ -1,5 +1,6 @@
 # Consolidated Conceptual Model
 ## Consolidated UML
+<img width="1595" height="1215" alt="image" src="https://github.com/user-attachments/assets/1da1e87a-5866-4de4-80bd-65182f302b6d" />
 
 ## Glossary
 
