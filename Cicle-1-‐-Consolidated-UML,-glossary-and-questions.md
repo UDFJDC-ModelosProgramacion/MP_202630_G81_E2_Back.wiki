@@ -114,7 +114,7 @@ No. An adopter can only have one active trial cohabitation at a time.
 **Model impact:**
 Adopter–TrialCohabitation allows multiple records historically, but the business rule restricts simultaneous active processes to one.
 
-#### 12. Is a review associated with the pet, the adoption, the adopter, or the shelter?
+#### 11. Is a review associated with the pet, the adoption, the adopter, or the shelter?
 **Client clarification:**
 A review is associated with a completed adoption. The adopter writes the review about their adoption experience.
 
