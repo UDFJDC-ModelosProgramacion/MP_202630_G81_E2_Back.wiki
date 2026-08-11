@@ -25,6 +25,7 @@ The following diagrams represent the individual conceptual model developed by ea
 The following diagrams represent the individual conceptual model developed after comparing and discussing the individual models with the partners
 
 ### Sandoval Luna, Leal Anggel & Ardila Andres
+<img width="1595" height="1215" alt="image" src="https://github.com/user-attachments/assets/539c6254-656d-4c5e-bc79-0d312dcb67a7" />
 
 ### Nossa Isabella & Escobar Alejandro
 
