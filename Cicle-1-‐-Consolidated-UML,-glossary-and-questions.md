@@ -65,7 +65,7 @@ Trial cohabitation is mandatory before an adoption can be completed. At the end 
 **Model impact:**
 TrialCohabitation becomes a mandatory step in the adoption process.
 
-### 2. Can a pet have multiple adoption records throughout its lifetime if it is returned and adopted again?
+#### 2. Can a pet have multiple adoption records throughout its lifetime if it is returned and adopted again?
 **Client clarification:**
 Yes. A pet can be adopted multiple times during its lifetime if it is returned to the shelter.
 
