@@ -1,0 +1,30 @@
+# Conceptual Model
+
+## Individual Model
+
+The following diagrams represent the individual conceptual model developed by each team member to model the Pet Adoption application.
+
+### Sandoval Rodríguez Luna Alejandra
+<img width="1681" height="1312" alt="PetAdoption Class diagram (1)" src="https://github.com/user-attachments/assets/38d08223-7012-4d08-985c-82ac6f47b051" />
+
+### Ardila Duran Camilo Andres
+<img width="1026" height="1059" alt="image" src="https://github.com/user-attachments/assets/716d55ee-3360-4b34-ae9f-a801ff48488f" />
+
+### Escobar Barrios Alejandro
+<img width="1026" height="969" alt="image" src="https://github.com/user-attachments/assets/6c4d1819-6873-4e55-a639-c50ec8e0dc27" />
+
+### Anggel Felipe Leal Rivera
+<img width="681" height="823" alt="image" src="https://github.com/user-attachments/assets/7a86ea0b-e072-48bf-8481-2b260af9c845" />
+
+### Nossa Orjuela Isabella
+<img width="722" height="898" alt="WhatsApp Image 2026-08-10 at 7 59 36 PM" src="https://github.com/user-attachments/assets/7c464550-12b8-4453-b67f-8c92a2a9ad43" />
+
+
+## Pair Model
+
+The following diagrams represent the individual conceptual model developed after comparing and discussing the individual models with the partners
+
+### Sandoval Luna, Leal Anggel & Ardila Andres
+
+### Nossa Isabella & Escobar Alejandro
+
