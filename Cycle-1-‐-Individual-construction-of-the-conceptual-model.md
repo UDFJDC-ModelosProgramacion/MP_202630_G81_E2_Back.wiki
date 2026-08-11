@@ -28,3 +28,4 @@ The following diagrams represent the individual conceptual model developed after
 
 ### Nossa Isabella & Escobar Alejandro
 
+<img width="1080" height="1319" alt="WhatsApp Image 2026-08-10 at 10 15 50 PM" src="https://github.com/user-attachments/assets/a6bfb8ed-9c2a-4416-82ee-692bc6d54c46" />
