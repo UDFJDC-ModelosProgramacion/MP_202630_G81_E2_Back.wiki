@@ -122,4 +122,4 @@ A review is associated with a completed adoption. The adopter writes the review 
 **Model impact:**
 Review should be associated with Adoption, rather than directly with Pet or Shelter. An Adoption may have 0..1 review.
 
-<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/65257111-de17-4ec6-9d9b-1d6e8c1ebeea" />
+<img width="1800" height="864" alt="image" src="https://github.com/user-attachments/assets/65257111-de17-4ec6-9d9b-1d6e8c1ebeea" />
