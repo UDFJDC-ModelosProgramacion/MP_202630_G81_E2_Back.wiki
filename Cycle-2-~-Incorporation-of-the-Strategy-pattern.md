@@ -28,6 +28,8 @@ When evaluating an `AdoptionRequest`, the system must determine whether the adop
 
 **Applies to:** `Return`
 
+<img width="631" height="685" alt="image" src="https://github.com/user-attachments/assets/e5fde36e-4012-4452-9e89-b4a741bd53d6" />
+
 
 The project statement explicitly states that a pet may be returned to the shelter *"provided that the shelter's policies are observed"* — confirming, directly from the domain, that return policies vary by shelter. Some may require a minimum time window since the adoption (`TimeWindowPolicy`); others may condition the return on the pet's health status (`HealthConditionPolicy`).
 
@@ -35,14 +37,19 @@ The project statement explicitly states that a pet may be returned to the shelte
 
 **Applies to:** `Notification`
 
+<img width="712" height="255" alt="image" src="https://github.com/user-attachments/assets/db80079b-604d-459f-8366-05a4270af86c" />
+
 The system must send automatic notifications about trial cohabitation appointments, vaccination record updates, and medical event follow-ups, and the requirements do not restrict delivery to a single mechanism. `NotificationChannel` encapsulates the sending algorithm, with concrete implementations for email (`EmailNotification`), SMS (`SMSNotification`), and push notifications (`PushNotification`).
 
 
 ## Summary
 
-| Strategy | Client class | Concrete strategies | Basis for variation | Status |
-|---|---|---|---|---|
-| `EvaluationStrategy` | `TrialCohabition` | `VeterinarianEvaluation`, `ShelterEvaluation` | Team inference | Pending client confirmation |
-| `CompabilityLevel` | `AdoptionRequest` | `StrictCompability`, `FlexibleCompability` | Team inference | Pending client confirmation |
-| `ReturnPolicy` | `Return` | `TimeWindowPolicy`, `HealthConditionPolicy` | Explicit in requirements | Confirmed |
-| `NotificationChannel` | `Notification` | `EmailNotification`, `SMSNotification`, `PushNotification` | Architectural decision | Justified |
+| Strategy | Client class | Concrete strategies | Basis for variation |
+|---|---|---|---|
+| `EvaluationStrategy` | `TrialCohabition` | `VeterinarianEvaluation`, `ShelterEvaluation` | Team inference |
+| `CompabilityLevel` | `AdoptionRequest` | `StrictCompability`, `FlexibleCompability` | Team inference | 
+| `ReturnPolicy` | `Return` | `TimeWindowPolicy`, `HealthConditionPolicy` | Explicit in requirements |
+| `NotificationChannel` | `Notification` | `EmailNotification`, `SMSNotification`, `PushNotification` | Architectural decision |
+
+
+> Last Modification: 08/22/2026
