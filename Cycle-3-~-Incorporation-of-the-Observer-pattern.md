@@ -4,7 +4,7 @@
 
 Building on the Strategy pattern incorporated in the previous stage, our team reviewed the model, looking for points where an object's state change should propagate to several independent objects without them being tightly coupled, thus enabling the implementation of the Observer design pattern. Four Subject-Observer pairs were identified in two subsystems: how a request's state change reaches the parties that sent or manage it, how a pet's availability reacts to a return, and how medical follow-up information reaches the responsible individuals. In all cases, the Subject notifies through a generic interface, allowing new observers to be added later without modifying the Subject itself.
 
-<img width="3911" height="1693" alt="petadoptioncouple Class diagram" src="https://github.com/user-attachments/assets/b45b0a20-3bb8-4e6e-8097-1659a564d80c" />
+<img width="1915" height="824" alt="image" src="https://github.com/user-attachments/assets/a4d99e85-a2ff-4a98-81c5-3f028e3262d9" />
 
 <img width="1592" height="668" alt="image" src="https://github.com/user-attachments/assets/600ed1d1-a60c-4baa-8f89-249e40afb84f" />
 
