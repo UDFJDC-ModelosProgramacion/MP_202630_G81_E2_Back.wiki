@@ -14,16 +14,17 @@ User | Escobar Barrios Alejandro
 Review | Escobar Barrios Alejandro
 Pet | Nossa Orjuela Isabella
 Photo | Nossa Orjuela Isabella
-MedicalEvent | Nossa Orjuela Isabella
 VaccinationRecord | Nossa Orjuela Isabella
 Vaccine | Nossa Orjuela Isabella
 Message | Leal Rivera Anggel Felipe
 Notification | Leal Rivera Anggel Felipe
 Event | Leal Rivera Anggel Felipe
 TrialCohabitationRequest | Ardila Duran Camilo Andres
-Adoption | Ardila Duran Camilo Andres
+AdoptionRequest | Ardila Duran Camilo Andres
+TrialCohabition | Ardila Duran Camilo Andres
+Return | Ardila Duran Camilo Andres
 Request | Ardila Duran Camilo Andres
+Adoption | Ardila Duran Camilo Andres
 FollowUp | Sandoval Rodríguez Luna ALejandra
-TrialCohabition | Sandoval Rodríguez Luna Alejandra
-AdoptionRequest | Sandoval Rodríguez Luna Alejandra
-Return | Sandoval Rodríguez Luna Alejandra
+MedicalEvent| Sandoval Rodríguez Luna Alejandra
+Review | Sandoval Rodríguez Luna Alejandra
