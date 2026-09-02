@@ -32,7 +32,6 @@ Return | Ardila Duran Camilo Andres
 Request | Ardila Duran Camilo Andres
 TimeWindowPolicy | Sandoval Rodríguez Luna Alejandra
 HealthConditionPolicy | Sandoval Rodríguez Luna Alejandra
-ReturnPolicy | Sandoval Rodríguez Luna Alejandra
 VeterinarianEvaluation | Sandoval Rodríguez Luna Alejandra
 ShelterEvaluation | Sandoval Rodríguez Luna Alejandra
 FlexibleCompability | Sandoval Rodríguez Luna Alejandra
