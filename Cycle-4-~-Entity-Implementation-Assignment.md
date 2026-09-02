@@ -9,7 +9,6 @@ Entity | Implementation Responsible
 -- | --
 Shelter | Escobar Barrios Alejandro
 Veterinarian | Escobar Barrios Alejandro
-Event | Escobar Barrios Alejandro
 Adopter | Escobar Barrios Alejandro
 User | Escobar Barrios Alejandro
 Review | Escobar Barrios Alejandro
@@ -18,21 +17,13 @@ Photo | Nossa Orjuela Isabella
 MedicalEvent | Nossa Orjuela Isabella
 VaccinationRecord | Nossa Orjuela Isabella
 Vaccine | Nossa Orjuela Isabella
-FollowUp | Nossa Orjuela Isabella
 Message | Leal Rivera Anggel Felipe
 Notification | Leal Rivera Anggel Felipe
-EmailNotification | Leal Rivera Anggel Felipe
-SMSNotification | Leal Rivera Anggel Felipe
-PushNotification | Leal Rivera Anggel Felipe
-AdoptionRequest | Ardila Duran Camilo Andres
+Event | Leal Rivera Anggel Felipe
 TrialCohabitationRequest | Ardila Duran Camilo Andres
-TrialCohabitation | Ardila Duran Camilo Andres
 Adoption | Ardila Duran Camilo Andres
-Return | Ardila Duran Camilo Andres
 Request | Ardila Duran Camilo Andres
-TimeWindowPolicy | Sandoval Rodríguez Luna Alejandra
-HealthConditionPolicy | Sandoval Rodríguez Luna Alejandra
-VeterinarianEvaluation | Sandoval Rodríguez Luna Alejandra
-ShelterEvaluation | Sandoval Rodríguez Luna Alejandra
-FlexibleCompability | Sandoval Rodríguez Luna Alejandra
-StrictCompability | Sandoval Rodríguez Luna Alejandra
+FollowUp | Sandoval Rodríguez Luna ALejandra
+TrialCohabition | Sandoval Rodríguez Luna Alejandra
+AdoptionRequest | Sandoval Rodríguez Luna Alejandra
+Return | Sandoval Rodríguez Luna Alejandra
