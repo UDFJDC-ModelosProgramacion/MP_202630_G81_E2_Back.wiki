@@ -75,7 +75,6 @@ This page documents the business rules defined for each entity and many-to-many 
 | TrialCohabitationEntity | readAllTrials | 1. If filters (such as status or date range) are combined, all criteria must match to return the result. | Escobar Barrios Alejandro |
 | TrialCohabitationEntity | updateTrial | 1. Invalid identifiers or null attributes are not accepted.<br>2. A trial cohabitation already in "finished" status cannot be changed back to "in progress". | Escobar Barrios Alejandro |
 | TrialCohabitationEntity | deleteTrial | 1. Invalid identifiers are not accepted.<br>2. A trial cohabitation record that is already ongoing or has finished cannot be deleted; only records in "pending" status can be deleted. | Escobar Barrios Alejandro |
-| TrialCohabitationRequestEntity | — | Not yet defined. | Nossa Orjuela Isabella |
 | UserEntity | createUser | 1. No mandatory attribute can be null or empty.<br>2. The email address must be unique in the system.<br>3. The password must meet the minimum security requirements. | Leal Rivera Anggel Felipe |
 | UserEntity | readUser | 1. If the user does not exist, a message indicating this is shown.<br>2. Sensitive user data must not be returned in the response. | Leal Rivera Anggel Felipe |
 | UserEntity | readAllUser | 1. Only users with an administrator role can list all users.<br>2. If multiple filters are applied, all must match for results to be returned. | Leal Rivera Anggel Felipe |
