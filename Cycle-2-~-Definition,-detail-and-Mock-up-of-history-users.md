@@ -73,6 +73,11 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. When created (201), a confirmation is shown and the user is redirected to the shelter detail (HU03).
   7. Only users with the shelter administrator role see the register option.
   8. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Registration of a Shelter.
+  <img width="1280" height="832" alt="Desktop - Screen - HU01 Registro de Usuario" src="https://github.com/user-attachments/assets/5532706b-9958-4aa8-80cb-1577d64a522a" />
+  2. Conormation of Registration
+  3. Error in Registration
 
 ### HU02 – View the list of shelters
 
