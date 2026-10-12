@@ -374,7 +374,7 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
 <body>
 <!--StartFragment--><html><head></head><body><h1>User Stories Definition: MedicalEvent, TrialCohabitationRequest, Adoption</h1>
 <blockquote>
-<p>Draft. Numbering continues after HU22. Backend messages, status values and role rules are assumptions based on the business rules of each entity and must be checked against the real backend before closing the stories.</p>
+
 </blockquote>
 <h2>MedicalEvent</h2>
 
