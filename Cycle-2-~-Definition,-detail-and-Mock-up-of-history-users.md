@@ -504,7 +504,7 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Error in the edition</li>
 <img width="696" height="389" alt="image" src="https://github.com/user-attachments/assets/b3e02f18-5a67-4de1-8388-25c1022487e4" />
 
-<li>Edit confirmation</li>
+<li>Edit succeed</li>
 <img width="696" height="387" alt="image" src="https://github.com/user-attachments/assets/b36a244f-1810-4375-bc2f-ae124f2a78d2" />
 
 
@@ -523,6 +523,13 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the shelter administrator sees the delete option.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Delete confirmation</li>
+<img width="700" height="386" alt="image" src="https://github.com/user-attachments/assets/4e437f5d-fc23-4312-8419-67a883ee2284" />
+
+<li>Succesfully deleted</li>
+<img width="699" height="393" alt="image" src="https://github.com/user-attachments/assets/9a42550b-9cbb-4173-8546-9aaa9677ef63" />
+
 </li>
 </ul>
 <h3>HU28 – View medical events with filters</h3>
