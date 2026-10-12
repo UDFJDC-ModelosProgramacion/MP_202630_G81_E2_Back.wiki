@@ -358,3 +358,330 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. If the pet does not exist, the 404 "Pet not found" is shown. If the record does not exist, "Vaccination record not found" is shown. If the ids are not valid, "Pet id is not valid" or "Vaccination record id is not valid" is shown.
   7. The veterinarian and the shelter administrator can use this view.
   8. Meets CT1 to CT4.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>User Stories Definition: MedicalEvent, TrialCohabitationRequest, Adoption</h1>
+<blockquote>
+<p>Draft. Numbering continues after HU22. Backend messages, status values and role rules are assumptions based on the business rules of each entity and must be checked against the real backend before closing the stories.</p>
+</blockquote>
+<h2>MedicalEvent</h2>
+
+ID | Name | Summary | Details | Reviews
+-- | -- | -- | -- | --
+HU23 | Register a medical event | As a veterinarian, I want to register a medical event in a pet's history so that its health history stays up to date. | Isabella Nossa | (pending)
+HU24 | View a pet's medical history | As an adopter, I want to view a pet's medical history so that I know its health background before adopting. | Isabella Nossa | (pending)
+HU25 | View medical event details | As a veterinarian, I want to view the full details of a medical event so that I can review what was done. | Isabella Nossa | (pending)
+HU26 | Edit a medical event | As a veterinarian, I want to edit a medical event so that I can correct or complete its information. | Isabella Nossa | (pending)
+HU27 | Delete a medical event | As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct. | Isabella Nossa | (pending)
+HU28 | View medical events with filters | As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly. | Isabella Nossa | (pending)
+
+
+<hr>
+<h1>User Stories Detail: MedicalEvent, TrialCohabitationRequest, Adoption</h1>
+<p><strong>Detailed by:</strong> Isabella Nossa<br>
+<strong>Reviewed by:</strong> (pending)</p>
+<h2>Cross-cutting criteria</h2>
+<p>These criteria are the same as in the previous document and apply to every story. Each story references them as CT1 to CT4.</p>
+<ul>
+<li><strong>CT1. Backend errors:</strong> 404 and 412 responses are shown with the message returned by the backend (<code>apierror.message</code>) in a visible alert. The form keeps what the user typed.</li>
+<li><strong>CT2. Screen states:</strong> A loading indicator is shown while data is fetched. An empty list shows an explanatory message, because the backend answers 200 with an empty list rather than a message.</li>
+<li><strong>CT3. Role permissions:</strong> Create, edit and delete actions are only shown to the roles authorized in each story. Every delete action asks for confirmation.</li>
+<li><strong>CT4. Forms:</strong> Required fields are marked and validated on the client before submitting. The backend still validates. Dates are shown as a day, without time.</li>
+</ul>
+<h2>MedicalEvent</h2>
+<h3>HU23 – Register a medical event</h3>
+<ul>
+<li><strong>Description:</strong> As a veterinarian, I want to register a medical event in a pet's history so that its health history stays up to date.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The form asks for date, type and description, all required and marked as such. The type is chosen from a list with fixed values (for example rescue, birth at the shelter, checkup, surgery, treatment, other).</li>
+<li>The event is linked to the pet from its profile (the front sends <code>pet.id</code>). If the pet does not exist, the 404 "The pet with the given id was not found" is shown.</li>
+<li>The event date cannot be in the future. The date picker stops at today and, if a future date is sent, "Event date cannot be a future date" is shown.</li>
+<li>If the backend rejects the date for any other reason, its message is shown next to the field.</li>
+<li>If a required field is missing, the backend message (for example "Date cannot be null", "Type cannot be null or empty" or "Description cannot be null or empty") appears next to the field.</li>
+<li>If the pet already has an event with the same type, date and description (ignoring case), "This pet already has a medical event with the same type, date and description" is shown.</li>
+<li>When created (201), a confirmation is shown and the event appears in the pet's medical history (HU24).</li>
+<li>Only the veterinarian sees the register option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+<li><strong>Mock ups:</strong>
+<ol>
+<li>Registration of a medical event.</li>
+<li>Confirmation of registration.</li>
+<li>Error in registration.</li>
+</ol>
+</li>
+</ul>
+<h3>HU24 – View a pet's medical history</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter, I want to view a pet's medical history so that I know its health background before adopting.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>From the pet's profile (HU08), the events are listed sorted by date, most recent first. Each one shows date, type and a short description.</li>
+<li>Selecting an event opens its detail (HU25).</li>
+<li>If the pet has no events, "This pet has no registered medical events" is shown. Since a pet is always registered with an arrival event (HU06), this state is only expected with legacy data.</li>
+<li>If the pet does not exist, the 404 "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.</li>
+<li>The veterinarian also sees the register action (HU23) and the edit action (HU26). The shelter administrator also sees the delete action (HU27).</li>
+<li>Any role can view the history.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU25 – View medical event details</h3>
+<ul>
+<li><strong>Description:</strong> As a veterinarian, I want to view the full details of a medical event so that I can review what was done.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Date, type, full description and the pet it belongs to are shown, with a link to the pet's profile (HU08).</li>
+<li>If the event does not exist, the 404 "Medical event not found" is shown. If the id is not valid, "Medical event id is not valid" is shown.</li>
+<li>If the user arrives from a pet's history, the backend validates that the event belongs to it. If it does not, "The medical event is not associated with the pet" is shown.</li>
+<li>The veterinarian also sees the edit action (HU26) and the shelter administrator the delete action (HU27).</li>
+<li>Any role can view the detail.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU26 – Edit a medical event</h3>
+<ul>
+<li><strong>Description:</strong> As a veterinarian, I want to edit a medical event so that I can correct or complete its information.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The form is prefilled with the current data. Type and description can be edited. The date is shown but disabled.</li>
+<li>Type and description are required. If one is missing, "Type cannot be null or empty" or "Description cannot be null or empty" is shown next to the field.</li>
+<li>If another date were sent anyway, "Event date cannot be modified once the event has been created" is shown. The form explains that, if the date was a mistake, the event must be deleted and registered again.</li>
+<li>If the change would leave two events of the pet with the same type, date and description, "This pet already has a medical event with the same type, date and description" is shown. The event being edited does not count as a duplicate.</li>
+<li>The event keeps belonging to the same pet, which cannot be changed.</li>
+<li>When saved (200), a confirmation and the updated event are shown.</li>
+<li>If the event or the pet does not exist, "Medical event not found" or "The pet with the given id was not found" is shown. If the event does not belong to the pet, "The medical event is not associated with the pet" is shown.</li>
+<li>Only the veterinarian sees the edit option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU27 – Delete a medical event</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Pressing delete opens a confirmation with the event's type and date that warns the action cannot be undone.</li>
+<li>If it is deleted (204), a confirmation is shown and the event disappears from the pet's history.</li>
+<li>The only medical event of a pet, which describes its arrival at the shelter, cannot be deleted. The front disables the action and, if the backend rejects it, shows "A pet must keep at least one medical event describing its arrival at the shelter".</li>
+<li>If the pet has already been adopted, with a finalized adoption, "A medical event that is part of the history of an already adopted pet cannot be deleted" is shown.</li>
+<li>If the event or the pet does not exist, "Medical event not found" or "The pet with the given id was not found" is shown. If the ids are not valid, "Medical event id is not valid" or "Pet id is not valid" is shown. If the event does not belong to the pet, "The medical event is not associated with the pet" is shown.</li>
+<li>Only the shelter administrator sees the delete option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU28 – View medical events with filters</h3>
+<ul>
+<li><strong>Description:</strong> As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The view has three optional filters: pet, type and date. They can be combined and the event must meet all of them.</li>
+<li>The type is chosen from a list with fixed values and compared as exact text ignoring case. The date is compared by exact day.</li>
+<li>Each result shows date, type, a short description and the pet with its shelter.</li>
+<li>If no event matches, "No medical events found with those filters" and a button to clear them are shown. If there are no registered events, "There are no registered medical events yet" is shown.</li>
+<li>If the pet does not exist, the 404 "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.</li>
+<li>Selecting an event opens its detail (HU25).</li>
+<li>The veterinarian and the shelter administrator can use this view.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h2>TrialCohabitationRequest</h2>
+<h3>HU29 – Submit a trial cohabitation request</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter, I want to request a trial cohabitation with a pet so that I can check our compatibility before adopting.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>From the pet's profile (HU08), the form asks for the proposed start date and the duration of the trial in days, both required. A message to the shelter is optional.</li>
+<li>The request is created with the authenticated adopter and the selected pet (the front sends <code>adopter.id</code> and <code>pet.id</code>). It is created with the status "Pending".</li>
+<li>The start date cannot be earlier than today. The date picker does not allow past days but does allow today. If a past date is sent, "Start date cannot be earlier than the current date" is shown.</li>
+<li>The duration must be greater than zero and within the allowed maximum. If not, "Duration must be greater than zero" or the backend's maximum message is shown next to the field.</li>
+<li>If a required field is missing, the backend message (for example "Start date cannot be null" or "Duration cannot be null") appears next to the field.</li>
+<li>If the adopter already has a pending or active request for the same pet, "The adopter already has an open trial cohabitation request for this pet" is shown.</li>
+<li>If the pet already has an active adoption or an active trial cohabitation, "A pet with an active adoption or trial cohabitation cannot receive a new request" is shown. The register option is not shown for those pets.</li>
+<li>If the adopter or the pet does not exist, the 404 "Adopter not found" or "The pet with the given id was not found" is shown.</li>
+<li>When created (201), a confirmation is shown and the user is redirected to the request detail (HU32).</li>
+<li>Only the adopter sees the register option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU30 – View my trial cohabitation requests</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter, I want to see my trial cohabitation requests and their status so that I can follow up on them.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Only the requests of the authenticated adopter are listed. Each one shows the pet's name, the shelter, the proposed start date, the duration and the status.</li>
+<li>The status is shown with text and not only color: "Pending", "Approved", "Rejected" or "Cancelled".</li>
+<li>The list is sorted by creation date, most recent first. An optional status filter is available.</li>
+<li>If the adopter has no requests, "You have not submitted any trial cohabitation requests yet" is shown, with a link to search pets (HU07). If the filter matches none, "No requests found with that status" and a button to clear it are shown.</li>
+<li>Selecting a request opens its detail (HU32).</li>
+<li>If the adopter does not exist, the 404 "Adopter not found" is shown.</li>
+<li>Only the adopter can access this view.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU31 – View the requests received by my shelter</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to see the trial cohabitation requests for my shelter's pets, filtered by status and pet, so that I can manage them.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Only the requests for pets of the administrator's shelter are listed. Each one shows the adopter, the pet, the proposed start date, the duration and the status.</li>
+<li>There are two optional filters, status (pending, approved, rejected, cancelled or all) and pet, which can be combined. A request must meet every filter provided.</li>
+<li>Pending requests are shown first, then the rest sorted by creation date.</li>
+<li>If the shelter has received no requests, "Your shelter has not received any trial cohabitation requests yet" is shown. If the filters match none, "No requests found with those filters" and a button to clear them are shown.</li>
+<li>Each row offers view detail (HU32) and, for pending requests, approve or reject (HU33).</li>
+<li>The screen needs to know which shelter belongs to the administrator from the authenticated user.</li>
+<li>Only the shelter administrator can access this view.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU32 – View trial cohabitation request details</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter or shelter administrator, I want to view a request's details so that I know its status and context.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The pet (with a link to its profile, HU08), the adopter, the shelter, the proposed start date, the duration, the message, the status and the creation date are shown. If there is no message, "Not registered" is shown.</li>
+<li>If the request was approved, a link to the resulting trial cohabitation is shown. If it was rejected, the reason is shown when it exists.</li>
+<li>An adopter can only view their own requests and an administrator only those of their shelter. Otherwise, the backend message is shown.</li>
+<li>If the request does not exist, the 404 "Trial cohabitation request not found" is shown. If the id is not valid, "Trial cohabitation request id is not valid" is shown.</li>
+<li>The adopter also sees the cancel action (HU34) when the request is pending. The administrator sees approve and reject (HU33) when it is pending.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU33 – Approve or reject a trial cohabitation request</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to approve or reject a request so that the adopter knows whether the trial can start.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Approve and reject are only shown for requests with the status "Pending". Rejecting asks for a reason, which is optional, and both actions ask for confirmation.</li>
+<li>When approved (200), the status becomes "Approved", a trial cohabitation is created from the request, and the confirmation links to it. The adopter receives a notification.</li>
+<li>When rejected (200), the status becomes "Rejected" and the adopter receives a notification with the reason, if any.</li>
+<li>If the request is no longer pending, "Only pending trial cohabitation requests can be answered" is shown and the list is refreshed.</li>
+<li>If the pet already has an active adoption or trial cohabitation, "A pet with an active adoption or trial cohabitation cannot be approved for a new trial" is shown.</li>
+<li>If the request does not exist, the 404 "Trial cohabitation request not found" is shown. If the id is not valid, "Trial cohabitation request id is not valid" is shown.</li>
+<li>Only the administrator of the pet's shelter sees these options.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU34 – Cancel a trial cohabitation request</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter, I want to cancel a request that has not been answered so that I can withdraw if I change my mind.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Pressing cancel opens a confirmation with the pet's name that warns the action cannot be undone.</li>
+<li>If it is cancelled (200), a confirmation is shown, the status becomes "Cancelled" and the request stays in the adopter's list (HU30) for traceability.</li>
+<li>Only requests with the status "Pending" can be cancelled. Otherwise, "Only pending trial cohabitation requests can be cancelled" is shown. The front hides the action for the rest.</li>
+<li>The shelter's administrator is notified of the cancellation.</li>
+<li>If the request does not exist, the 404 "Trial cohabitation request not found" is shown. If the id is not valid, "Trial cohabitation request id is not valid" is shown.</li>
+<li>Only the adopter who submitted the request sees the cancel option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h2>Adoption</h2>
+<h3>HU35 – Register an adoption</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to register the adoption of a pet after a successful trial cohabitation so that the process is formally completed.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The form is opened from a finished trial cohabitation and asks for the adoption date and observations. The date is required and the observations are optional. The adopter, the pet and the trial cohabitation are shown, not editable.</li>
+<li>The adoption is linked to the trial cohabitation, the adopter and the pet (the front sends <code>trialCohabitation.id</code>). If the trial cohabitation does not exist, the 404 "Trial cohabitation not found" is shown.</li>
+<li>The adoption date cannot be in the future. The date picker stops at today and, if a future date is sent, "Adoption date cannot be a future date" is shown. It also cannot be earlier than the trial cohabitation start date: "Adoption date cannot be earlier than the trial cohabitation start date".</li>
+<li>If the date is missing, "Adoption date cannot be null" is shown next to the field.</li>
+<li>If the trial cohabitation was not completed successfully, or ended in a return, "Only a successful trial cohabitation can lead to an adoption" is shown.</li>
+<li>If the trial cohabitation already has an adoption, or the pet is already adopted, "An adoption already exists for this trial cohabitation" or "The pet has already been adopted" is shown.</li>
+<li>When created (201), a confirmation is shown, the pet stops being offered for adoption and the user is redirected to the adoption detail (HU37). The adopter receives a notification.</li>
+<li>Only the administrator of the pet's shelter sees the register option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU36 – View my adoptions</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter, I want to view the pets I have adopted so that I can keep track of them.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Only the adoptions of the authenticated adopter are listed. Each one shows the pet's name, species, the shelter, the adoption date and the status.</li>
+<li>The status is shown with text and not only color: "Active" or "Returned".</li>
+<li>The list is sorted by adoption date, most recent first.</li>
+<li>If the adopter has no adoptions, "You have not adopted any pets yet" is shown, with a link to search pets (HU07).</li>
+<li>Selecting an adoption opens its detail (HU37), and the pet's name links to its profile (HU08).</li>
+<li>If the adopter does not exist, the 404 "Adopter not found" is shown.</li>
+<li>Only the adopter can access this view.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU37 – View adoption details</h3>
+<ul>
+<li><strong>Description:</strong> As an adopter or shelter administrator, I want to view an adoption's details so that I know its data and status.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The adoption date, the status, the observations, the pet (link to HU08), the adopter, the shelter and the originating trial cohabitation are shown. If there are no observations, "Not registered" is shown.</li>
+<li>If the adoption was returned, the return date and reason are shown, when they exist.</li>
+<li>An adopter can only view their own adoptions and an administrator only those of their shelter. Otherwise, the backend message is shown.</li>
+<li>If the adoption does not exist, the 404 "Adoption not found" is shown. If the id is not valid, "Adoption id is not valid" is shown.</li>
+<li>The shelter's administrator also sees the actions edit (HU39) and delete (HU40).</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU38 – View my shelter's adoptions with filters</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to view my shelter's adoptions filtered by adopter, pet and date so that I can review its adoption history.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Only the adoptions of the administrator's shelter are listed. Each one shows the adopter, the pet, the adoption date and the status.</li>
+<li>There are three optional filters, adopter, pet and date, which can be combined. An adoption must meet every filter provided. The date is compared by exact day.</li>
+<li>The total number of adoptions is shown.</li>
+<li>If the shelter has no adoptions, "Your shelter has no registered adoptions yet" is shown. If the filters match none, "No adoptions found with those filters" and a button to clear them are shown.</li>
+<li>Selecting an adoption opens its detail (HU37).</li>
+<li>The screen needs to know which shelter belongs to the administrator from the authenticated user.</li>
+<li>Only the shelter administrator can access this view.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU39 – Edit an adoption</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to edit an adoption's observations so that its record stays accurate.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>The form is prefilled. Only the observations can be edited. The adoption date, the pet, the adopter and the trial cohabitation are shown but disabled.</li>
+<li>If another date, pet or adopter were sent anyway, "Adoption date cannot be modified", "The pet of an adoption cannot be modified" or "The adopter of an adoption cannot be modified" is shown.</li>
+<li>Observations can be emptied.</li>
+<li>When saved (200), a confirmation and the updated adoption are shown. Its follow-ups, reviews and return are kept.</li>
+<li>If the adoption does not exist, the 404 "Adoption not found" is shown. If the id is not valid, "Adoption id is not valid" is shown.</li>
+<li>Only the administrator of the pet's shelter sees the edit option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul>
+<h3>HU40 – Delete an adoption</h3>
+<ul>
+<li><strong>Description:</strong> As a shelter administrator, I want to delete an adoption registered by mistake so that the pet becomes available again.</li>
+<li><strong>Acceptance criteria:</strong>
+<ol>
+<li>Pressing delete opens a confirmation with the pet's and the adopter's names that warns the action cannot be undone.</li>
+<li>If it is deleted (204), a confirmation is shown, the user returns to the shelter's adoptions (HU38) and the pet is offered for adoption again.</li>
+<li>If the adoption has follow-ups, "An adoption with associated follow-ups cannot be deleted" is shown.</li>
+<li>If the adoption has a return, "An adoption with an associated return cannot be deleted" is shown.</li>
+<li>If it has history in general, "An adoption with associated history cannot be deleted, in order to maintain traceability" is shown. For that reason only recently registered adoptions can be deleted.</li>
+<li>If the adoption does not exist, the 404 "Adoption not found" is shown. If the id is not valid, "Adoption id is not valid" is shown.</li>
+<li>Only the administrator of the pet's shelter sees the delete option.</li>
+<li>Meets CT1 to CT4.</li>
+</ol>
+</li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
