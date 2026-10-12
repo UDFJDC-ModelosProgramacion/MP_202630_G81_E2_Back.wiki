@@ -681,7 +681,13 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the shelter administrator can access this view.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
-</li>
+
+<li>Request's view</li>
+<img width="699" height="391" alt="image" src="https://github.com/user-attachments/assets/cf4ae580-6d15-4699-aa10-00a611e3623e" />
+
+<li>No requests</li>
+<img width="700" height="390" alt="image" src="https://github.com/user-attachments/assets/f78e777b-190b-4631-9527-edb1155ce115" />
+
 </ul>
 <h3>HU32 – View trial cohabitation request details</h3>
 <ul>
@@ -695,6 +701,10 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>The adopter also sees the cancel action (HU34) when the request is pending. The administrator sees approve and reject (HU33) when it is pending.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Request details</li>
+<img width="698" height="396" alt="image" src="https://github.com/user-attachments/assets/f2663143-4a17-4c3f-88a4-88d79f189990" />
+
 </li>
 </ul>
 <h3>HU33 – Approve or reject a trial cohabitation request</h3>
@@ -711,6 +721,16 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the administrator of the pet's shelter sees these options.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Aprove or reject a request</li>
+<img width="696" height="392" alt="image" src="https://github.com/user-attachments/assets/96d4950e-a419-4458-bf3c-e0aa9bcca961" />
+
+<li>Reject message</li>
+<img width="703" height="389" alt="image" src="https://github.com/user-attachments/assets/87056d8a-d950-4425-8382-4532278c2050" />
+
+<li>Request aproved/rejected </li>
+<img width="699" height="387" alt="image" src="https://github.com/user-attachments/assets/5c5582c3-6a74-4a73-9e97-3d6e4cb696e6" />
+
 </li>
 </ul>
 <h3>HU34 – Cancel a trial cohabitation request</h3>
@@ -726,6 +746,16 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the adopter who submitted the request sees the cancel option.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Request details</li>
+<img width="699" height="393" alt="image" src="https://github.com/user-attachments/assets/f0e251a9-5781-4ea4-9596-c2b9fbc8aaef" />
+
+<li>Close confirmation</li>
+<img width="701" height="388" alt="image" src="https://github.com/user-attachments/assets/cfb3cd49-7906-4058-874a-3e8f2c44b4d8" />
+
+<li>Request closed</li>
+<img width="698" height="389" alt="image" src="https://github.com/user-attachments/assets/60af4410-0b20-4271-9282-e0828c01aa7d" />
+
 </li>
 </ul>
 <h2>Adoption</h2>
