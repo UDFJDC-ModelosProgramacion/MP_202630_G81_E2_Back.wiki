@@ -334,6 +334,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. If the record does not exist, the 404 "Vaccination record not found" is shown. If the id is not valid, "Vaccination record id is not valid" is shown.
   7. Any role can view the record.
   8. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Vaccination Record
+  <img width="1280" height="832" alt="HU18 Carné de vacunación@1x (1)" src="https://github.com/user-attachments/assets/7f5b6e85-ad63-410b-aa23-5ca70e65800c" />
 
 ### HU19 – Register a vaccine
 
@@ -349,6 +352,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   8. When created (201), a confirmation is shown and the vaccine appears in the record.
   9. Only the veterinarian sees the register option.
   10. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Register a vaccine
+  <img width="1280" height="832" alt="HU19 y HU20 Modal de vacuna@1x" src="https://github.com/user-attachments/assets/e021b6d2-53d8-44de-99ac-6068d2f48573" />
 
 ### HU20 – Edit a vaccine
 
@@ -363,6 +369,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. If the vaccine or the record does not exist, "Vaccine not found" or "Vaccination record not found" is shown. If the vaccine does not belong to the record, "The vaccine is not associated with the vaccination record" is shown.
   8. Only the veterinarian sees the edit option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Edit vaccine
+  <img width="1280" height="832" alt="HU19 y HU20 Modal de vacuna@1x (4)" src="https://github.com/user-attachments/assets/736f65d0-92f5-4996-be91-ea19b2169099" />
 
 ### HU21 – Delete a vaccine
 
