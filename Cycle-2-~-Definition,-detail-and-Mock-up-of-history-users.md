@@ -169,6 +169,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   9. When created (201), a confirmation is shown and the pet's profile opens (HU08).
   10. Only the shelter administrator sees the register option.
   11. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Register a pet
+  <img width="1280" height="832" alt="HU06 Registro de mascota@1x" src="https://github.com/user-attachments/assets/e12eb234-8d0e-4515-b32d-b9bcb70860ba" />
 
 ### HU07 – Search pets with advanced filters
 
@@ -183,6 +186,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. Filtering by availability for adoption is pending until the backend exposes that data.
   8. Visitors and adopters can use it.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Pet Search (advanced)
+  <img width="1280" height="832" alt="HU07 Búsqueda de mascotas@1x" src="https://github.com/user-attachments/assets/892d41d7-7720-4056-bc8c-c8fc004c6a3e" />
 
 ### HU08 – View a pet's profile
 
@@ -196,6 +202,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. If the pet does not exist, the 404 "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.
   7. The shelter's administrator also sees the actions edit (HU10) and delete (HU11).
   8. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Pet Detail
+  <img width="1280" height="832" alt="HU08 Perfil de mascota@1x" src="https://github.com/user-attachments/assets/18d917bb-f1db-42a6-9710-439e43e6dc72" />
 
 ### HU09 – View my shelter's pet inventory
 
@@ -208,6 +217,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. The screen needs to know which shelter belongs to the administrator from the authenticated user.
   6. Only the shelter administrator can access this view.
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Pet inventory
+  <img width="1280" height="832" alt="HU09 Inventario de mascotas@1x" src="https://github.com/user-attachments/assets/792c0d0a-3d70-4f96-9851-cb0ab2dc8f19" />
 
 ### HU10 – Edit a pet
 
@@ -222,6 +234,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. If the pet does not exist, "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.
   8. Only the shelter administrator sees the edit option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Edit a Pet
+  <img width="1280" height="832" alt="HU10 Editar mascota@1x" src="https://github.com/user-attachments/assets/dd10e853-2cf0-441f-b266-59e875308a4b" />
 
 ### HU11 – Delete a pet
 
