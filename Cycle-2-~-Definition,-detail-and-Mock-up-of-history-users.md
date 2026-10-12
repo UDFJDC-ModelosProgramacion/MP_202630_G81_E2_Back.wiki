@@ -762,8 +762,9 @@ These criteria are the same as in the previous documents and apply to every stor
   7. Meets CT1 to CT4.
   
   
+<img width="1536" height="1024" alt="Wireframes de registro en PawHome" src="https://github.com/user-attachments/assets/88663774-1e9e-43b8-bd3b-01de7269e80e" />
 
-### ![Wireframes de registro en PawHome](/home/alexe/Descargas/Wireframes de registro en PawHome.png)HU42 – View the list of adopters
+
 
 * **Description:** As a shelter administrator, I want to view the adopters who have requested one of my shelter's pets so that I can review and manage their requests.
 * **Acceptance criteria:**
