@@ -371,42 +371,6 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   8. Meets CT1 to CT4.
 
 
-
-# Notification, Review, VaccinationRecord and Veterinarian
-
-## Notification
-
-| ID | Name | Description | Specified By | Reviewed By |
-| --- | --- | --- | --- | --- |
-| HU01 | View User Notifications with Date Filters | As a user, I want to view my notifications and filter them by date range so that I can quickly find relevant shelter announcements. | Andres Ardila | Luna Sandoval |
-| HU02 | Schedule a User Notification | As a shelter user, I want to create notifications with a message, date, time, and delivery channel (email, SMS, or push notification) so that I can receive reminders through my preferred channel. | Andres Ardila | Luna Sandoval |
-| HU03 | Edit or Delete a Pending Notification | As a user, I want to edit or delete a notification that has not yet been sent so that I can keep my notifications up to date. | Andres Ardila | Luna Sandoval |
-
-## Review
-
-| ID | Name | Description | Specified By | Reviewed By |
-| --- | --- | --- | --- | --- |
-| HU04 | View Reviews for a Pet | As a visitor or adopter, I want to view reviews for a pet and filter them by pet or adopter so that I can learn about other people's experiences before deciding to adopt. | Andres Ardila | Luna Sandoval |
-| HU05 | Submit a Review for an Adopted Pet | As an adopter, I want to submit a review with a rating from 1 to 5 and a comment about a pet whose adoption process has been completed so that I can share my experience with the community. | Andres Ardila | Luna Sandoval |
-| HU06 | Edit or Delete My Review | As the author of a review, I want to edit or delete my own review so that I can correct my opinion or remove it whenever necessary. | Andres Ardila | Luna Sandoval |
-
-## VaccinationRecord
-
-| ID | Name | Description | Specified By | Reviewed By |
-| --- | --- | --- | --- | --- |
-| HU07 | View a Pet's Vaccination Record | As an adopter or shelter staff member, I want to view a pet's vaccination record, including the vaccines administered, so that I can understand the pet's preventive health status. | Andres Ardila | Luna Sandoval |
-| HU08 | Create a Pet's Vaccination Record | As a shelter staff member, I want to create a vaccination record for a registered pet so that I can track its vaccinations from the moment it enters the shelter. | Andres Ardila | Luna Sandoval |
-| HU09 | Delete a Pet's Vaccination Record | As a shelter administrator, I want to delete a pet's vaccination record after adoption so that I can keep the shelter's information up to date. | Andres Ardila | Luna Sandoval |
-
-## Veterinarian
-
-| ID | Name | Description | Specified By | Reviewed By |
-| --- | --- | --- | --- | --- |
-| HU10 | View the List of Veterinarians with Filters | As a shelter user, I want to view veterinarians and filter them by specialization and availability so that I can choose the right professional for a pet. | Andres Ardila | Luna Sandoval |
-| HU11 | Register a Veterinarian at the Shelter | As a shelter administrator, I want to register a veterinarian with their contact information, specialization, and availability so that they can provide care for the shelter's pets. | Andres Ardila | Luna Sandoval |
-| HU12 | Update a Veterinarian's Specialization and Availability | As a shelter administrator, I want to update a veterinarian's specialization and availability so that users can access current information when scheduling appointments. | Andres Ardila | Luna Sandoval |
-
-
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>User Stories Definition: MedicalEvent, TrialCohabitationRequest, Adoption</h1>
@@ -1071,3 +1035,37 @@ These criteria are the same as in the previous documents and apply to every stor
   6. Only the adopter who owns the trial cohabitation sees the cancel option.
   7. Meets CT1 to CT4.
 
+
+# Notification, Review, VaccinationRecord and Veterinarian
+
+## Notification
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU61 | View User Notifications with Date Filters | As a user, I want to view my notifications and filter them by date range so that I can quickly find relevant shelter announcements. | Andres Ardila | Luna Sandoval |
+| HU62 | Schedule a User Notification | As a shelter user, I want to create notifications with a message, date, time, and delivery channel (email, SMS, or push notification) so that I can receive reminders through my preferred channel. | Andres Ardila | Luna Sandoval |
+| HU63 | Edit or Delete a Pending Notification | As a user, I want to edit or delete a notification that has not yet been sent so that I can keep my notifications up to date. | Andres Ardila | Luna Sandoval |
+
+## Review
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU64 | View Reviews for a Pet | As a visitor or adopter, I want to view reviews for a pet and filter them by pet or adopter so that I can learn about other people's experiences before deciding to adopt. | Andres Ardila | Luna Sandoval |
+| HU65 | Submit a Review for an Adopted Pet | As an adopter, I want to submit a review with a rating from 1 to 5 and a comment about a pet whose adoption process has been completed so that I can share my experience with the community. | Andres Ardila | Luna Sandoval |
+| HU66 | Edit or Delete My Review | As the author of a review, I want to edit or delete my own review so that I can correct my opinion or remove it whenever necessary. | Andres Ardila | Luna Sandoval |
+
+## VaccinationRecord
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU67 | View a Pet's Vaccination Record | As an adopter or shelter staff member, I want to view a pet's vaccination record, including the vaccines administered, so that I can understand the pet's preventive health status. | Andres Ardila | Luna Sandoval |
+| HU68 | Create a Pet's Vaccination Record | As a shelter staff member, I want to create a vaccination record for a registered pet so that I can track its vaccinations from the moment it enters the shelter. | Andres Ardila | Luna Sandoval |
+| HU69 | Delete a Pet's Vaccination Record | As a shelter administrator, I want to delete a pet's vaccination record after adoption so that I can keep the shelter's information up to date. | Andres Ardila | Luna Sandoval |
+
+## Veterinarian
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU70 | View the List of Veterinarians with Filters | As a shelter user, I want to view veterinarians and filter them by specialization and availability so that I can choose the right professional for a pet. | Andres Ardila | Luna Sandoval |
+| HU71 | Register a Veterinarian at the Shelter | As a shelter administrator, I want to register a veterinarian with their contact information, specialization, and availability so that they can provide care for the shelter's pets. | Andres Ardila | Luna Sandoval |
+| HU72 | Update a Veterinarian's Specialization and Availability | As a shelter administrator, I want to update a veterinarian's specialization and availability so that users can access current information when scheduling appointments. | Andres Ardila | Luna Sandoval |
