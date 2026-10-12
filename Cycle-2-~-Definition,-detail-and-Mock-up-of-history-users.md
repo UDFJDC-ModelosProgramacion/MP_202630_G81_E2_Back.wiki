@@ -76,8 +76,11 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
 * **Mock ups:**
   1. Registration of a Shelter.
   <img width="1280" height="832" alt="Desktop - Screen - HU01 Registro de Usuario" src="https://github.com/user-attachments/assets/5532706b-9958-4aa8-80cb-1577d64a522a" />
-  2. Conormation of Registration
+  2. Confirmation of Registration
+  <img width="1280" height="832" alt="Desktop - Screen - HU01 Registro de Refugio Exitoso" src="https://github.com/user-attachments/assets/db38eb52-b5ca-4c46-a5a9-066b421d4bcf" />
   3. Error in Registration
+  <img width="1280" height="832" alt="Desktop - Screen - HU01 Registro de Refugio Denegado" src="https://github.com/user-attachments/assets/a9d0659c-300a-4f86-b362-737a4f18f90f" />
+
 
 ### HU02 – View the list of shelters
 
@@ -90,6 +93,13 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. Selecting a shelter opens its detail (HU03).
   6. Any role can view the list.
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. List of shelters (without shelter registrations).
+  <img width="1280" height="832" alt="Desktop - Screen - HU02 Sin refugios registrados" src="https://github.com/user-attachments/assets/4d010870-af2d-4520-a78a-b3955d9b70db" />
+  2. List of Shelters
+ 
+  3. Selected Shelter specifications
+  
 
 ### HU03 – View shelter details
 
