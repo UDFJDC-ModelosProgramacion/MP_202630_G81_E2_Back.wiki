@@ -113,6 +113,10 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. If the shelter does not exist (404), "Shelter not found" is shown with a link back to the list. If the id is not valid (412), "Shelter id is not valid" is shown.
   6. The shelter's administrator also sees the actions edit (HU04), delete (HU05), register pet (HU06) and create event (HU12).
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Shelter detail
+  <img width="1280" height="832" alt="HU03 Detalle de refugio con datos@1x" src="https://github.com/user-attachments/assets/d0887c04-f72e-4ce2-8648-5d036035673b" />
+
 
 ### HU04 – Edit a shelter
 
