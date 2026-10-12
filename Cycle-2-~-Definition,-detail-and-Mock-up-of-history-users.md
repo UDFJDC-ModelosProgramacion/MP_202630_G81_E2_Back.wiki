@@ -477,6 +477,9 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Event's view.</li>
 <img width="703" height="392" alt="image" src="https://github.com/user-attachments/assets/df811e2d-7c43-4819-bdd5-f730bff1658c" />
 
+<li>Shelter's view.</li>
+<img width="705" height="393" alt="image" src="https://github.com/user-attachments/assets/fa8af759-fe27-4876-a5da-02221d21fc74" />
+
 </li>
 </ul>
 <h3>HU26 – Edit a medical event</h3>
@@ -494,10 +497,16 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the veterinarian sees the edit option.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
-<li>i Edit a medical event.</li>
+
+<li>Edit a medical event.</li>
 <img width="701" height="387" alt="image" src="https://github.com/user-attachments/assets/94bae881-53a9-4912-8d6c-e7a5cf24550b" />
-<li>ii Error in the edit.</li>
+
+<li>Error in the edition</li>
 <img width="696" height="389" alt="image" src="https://github.com/user-attachments/assets/b3e02f18-5a67-4de1-8388-25c1022487e4" />
+
+<li>Edit confirmation</li>
+<img width="696" height="387" alt="image" src="https://github.com/user-attachments/assets/b36a244f-1810-4375-bc2f-ae124f2a78d2" />
+
 
 </li>
 </ul>
