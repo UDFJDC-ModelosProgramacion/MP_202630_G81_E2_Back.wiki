@@ -751,7 +751,7 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <img width="699" height="393" alt="image" src="https://github.com/user-attachments/assets/f0e251a9-5781-4ea4-9596-c2b9fbc8aaef" />
 
 <li>Close confirmation</li>
-<img width="701" height="388" alt="image" src="https://github.com/user-attachments/assets/cfb3cd49-7906-4058-874a-3e8f2c44b4d8" />
+<img width="696" height="387" alt="image" src="https://github.com/user-attachments/assets/e79ec76e-de85-44e3-b2df-a580f282a094" />
 
 <li>Request closed</li>
 <img width="698" height="389" alt="image" src="https://github.com/user-attachments/assets/60af4410-0b20-4271-9282-e0828c01aa7d" />
