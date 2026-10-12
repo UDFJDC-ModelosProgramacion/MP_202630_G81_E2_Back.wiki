@@ -663,7 +663,7 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <img width="698" height="394" alt="image" src="https://github.com/user-attachments/assets/5d5b9895-d7bb-485c-ba74-f0ec1a840333" />
 
 <li>Empty view</li>
-<img width="700" height="393" alt="image" src="https://github.com/user-attachments/assets/bce36605-f1b7-4afe-be65-2479972dd7d3" />
+<img width="698" height="391" alt="image" src="https://github.com/user-attachments/assets/f1e5dbe8-7324-46d0-b549-e6e49576e7a2" />
 
 </li>
 </ul>
