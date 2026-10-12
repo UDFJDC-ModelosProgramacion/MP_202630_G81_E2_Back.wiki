@@ -253,6 +253,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. When created (201), a confirmation is shown and the event appears in the shelter's agenda (HU14) and in the general calendar (HU13).
   8. Only the shelter administrator sees the create option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Create a Calendar
+  <img width="1280" height="832" alt="HU12 y HU16 Formulario de evento@1x" src="https://github.com/user-attachments/assets/32c077cc-3998-4a0e-a870-8ac29968b93a" />
 
 ### HU13 – View the events calendar
 
@@ -267,6 +270,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. Selecting an event opens its detail (HU15).
   8. Any role can view the calendar.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Events Calendar
+  <img width="1280" height="832" alt="HU13 Calendario de eventos@1x" src="https://github.com/user-attachments/assets/20514682-a937-48a2-aa5d-61b5c2b97bea" />
 
 ### HU14 – View a shelter's events
 
@@ -279,6 +285,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. The shelter's administrator also sees the actions create (HU12), edit (HU16) and delete (HU17).
   6. Any role can view the list.
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. List of Shelter's event
+  <img width="1280" height="832" alt="HU14 Eventos de un refugio@1x (1)" src="https://github.com/user-attachments/assets/19f92f5c-9d19-4ee2-9fd1-98be80a67469" />
 
 ### HU15 – View event details
 
@@ -291,6 +300,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. The shelter's administrator also sees the actions edit (HU16) and delete (HU17). Delete is disabled if the event has already passed.
   6. Any role can view the detail.
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Event details
+  <img width="1280" height="832" alt="HU15 Detalle de evento@1x" src="https://github.com/user-attachments/assets/19beaf3d-b333-456d-b5f9-6ceb7efdde43" />
 
 ### HU16 – Edit an event
 
@@ -305,6 +317,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. If the event or the shelter does not exist, "Event not found" or "Shelter not found" is shown. If the event does not belong to the shelter, "The event is not associated with the shelter" is shown.
   8. Only the shelter administrator sees the edit option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Edit event
+  <img width="1280" height="832" alt="HU12 y HU16 Formulario de evento@1x (1)" src="https://github.com/user-attachments/assets/18794439-9230-4917-b813-034f32fbd3b5" />
 
 ### HU17 – Delete an event
 
