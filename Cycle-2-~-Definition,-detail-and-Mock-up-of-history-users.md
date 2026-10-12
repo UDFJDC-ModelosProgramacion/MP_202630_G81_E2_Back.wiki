@@ -421,8 +421,14 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li><strong>Mock ups:</strong>
 <ol>
 <li>Registration of a medical event.</li>
+<img width="698" height="392" alt="image" src="https://github.com/user-attachments/assets/210c7cf4-1a15-4de2-a4a9-c5fb267f7982" />
+
 <li>Confirmation of registration.</li>
+
+
 <li>Error in registration.</li>
+<img width="690" height="380" alt="image" src="https://github.com/user-attachments/assets/41478a8d-7cf0-47a6-ab35-fce046b20fc0" />
+
 </ol>
 </li>
 </ul>
@@ -470,6 +476,11 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the veterinarian sees the edit option.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+<li>i Edit a medical event.</li>
+<img width="701" height="387" alt="image" src="https://github.com/user-attachments/assets/94bae881-53a9-4912-8d6c-e7a5cf24550b" />
+<li>ii Error in the edit.</li>
+<img width="696" height="389" alt="image" src="https://github.com/user-attachments/assets/b3e02f18-5a67-4de1-8388-25c1022487e4" />
+
 </li>
 </ul>
 <h3>HU27 – Delete a medical event</h3>
