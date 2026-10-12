@@ -430,7 +430,6 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Confirmation of registration.</li>
 <img width="697" height="386" alt="image" src="https://github.com/user-attachments/assets/8923b05b-9dde-4cf1-85d3-1af2356fd773" />
 
-
 <li>Error in registration.</li>
 <img width="690" height="380" alt="image" src="https://github.com/user-attachments/assets/41478a8d-7cf0-47a6-ab35-fce046b20fc0" />
 
@@ -474,6 +473,10 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Any role can view the detail.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Event's view.</li>
+<img width="703" height="392" alt="image" src="https://github.com/user-attachments/assets/df811e2d-7c43-4819-bdd5-f730bff1658c" />
+
 </li>
 </ul>
 <h3>HU26 – Edit a medical event</h3>
