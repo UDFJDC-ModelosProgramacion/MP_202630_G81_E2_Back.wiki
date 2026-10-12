@@ -126,6 +126,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. If the shelter does not exist, the 404 "Shelter not found" is shown.
   7. Only the shelter administrator sees the edit option.
   8. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Edit Shelter
+  <img width="1280" height="832" alt="HU04 Editar refugio@1x" src="https://github.com/user-attachments/assets/2f509f22-9d1c-4424-b54d-feaca23603c7" />
 
 ### HU05 – Delete a shelter
 
@@ -139,6 +142,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. If the shelter does not exist, "Shelter not found" is shown. If the id is not valid, "Shelter id is not valid" is shown.
   7. Only the shelter administrator sees the delete option.
   8. Meets CT1 to CT4.
+* **Mock Ups:**
+1. Delete a Shelter
+  <img width="1280" height="832" alt="HU05 HU11 HU17 HU21 Eliminar@1x" src="https://github.com/user-attachments/assets/69e1c79c-99e0-4eb2-8d9d-2dc654381cc6" />
 
 ## Pet
 
@@ -157,6 +163,10 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   9. When created (201), a confirmation is shown and the pet's profile opens (HU08).
   10. Only the shelter administrator sees the register option.
   11. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Pet Registration
+  <img width="1280" height="832" alt="HU06 Registro de mascota@1x" src="https://github.com/user-attachments/assets/4f67e306-83af-418e-9a11-cb269bf125d1" />
+
 
 ### HU07 – Search pets with advanced filters
 
@@ -171,6 +181,10 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. Filtering by availability for adoption is pending until the backend exposes that data.
   8. Visitors and adopters can use it.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Advanced search of pets
+  <img width="1280" height="832" alt="HU07 Búsqueda de mascotas@1x" src="https://github.com/user-attachments/assets/9eec669d-6b96-413f-828e-70cc92d1c02e" />
+
 
 ### HU08 – View a pet's profile
 
@@ -184,6 +198,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   6. If the pet does not exist, the 404 "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.
   7. The shelter's administrator also sees the actions edit (HU10) and delete (HU11).
   8. Meets CT1 to CT4.
+* **Mock ups:**
+  1. View Pet profile
+  <img width="1280" height="832" alt="HU08 Perfil de mascota@1x" src="https://github.com/user-attachments/assets/24ad73ba-ff5d-4c1e-bed3-84347059ff29" />
 
 ### HU09 – View my shelter's pet inventory
 
@@ -196,6 +213,11 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. The screen needs to know which shelter belongs to the administrator from the authenticated user.
   6. Only the shelter administrator can access this view.
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. View of Pet's inventory
+  <img width="1280" height="832" alt="HU09 Inventario de mascotas@1x" src="https://github.com/user-attachments/assets/2f7ac3c5-2504-433e-81f6-bd1ddac09e69" />
+
+
 
 ### HU10 – Edit a pet
 
@@ -222,6 +244,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. If the pet does not exist, "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.
   6. Only the shelter administrator sees the delete option.
   7. Meets CT1 to CT4.
+* **Mock Ups:**
+1. Delete a Pet
+  <img width="1280" height="832" alt="HU05 HU11 HU17 HU21 Eliminar@1x" src="https://github.com/user-attachments/assets/69e1c79c-99e0-4eb2-8d9d-2dc654381cc6" />
 
 ## Event
 
@@ -238,6 +263,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. When created (201), a confirmation is shown and the event appears in the shelter's agenda (HU14) and in the general calendar (HU13).
   8. Only the shelter administrator sees the create option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Event Form
+  <img width="1280" height="832" alt="HU12 y HU16 Formulario de evento@1x" src="https://github.com/user-attachments/assets/9c6d6208-1b68-4441-b3c4-66ef785d10a5" />
 
 ### HU13 – View the events calendar
 
@@ -252,6 +280,10 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. Selecting an event opens its detail (HU15).
   8. Any role can view the calendar.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. View Events calendar
+  <img width="1280" height="832" alt="HU13 Calendario de eventos@1x" src="https://github.com/user-attachments/assets/7aba5d93-01f9-4034-825c-6729717ecfcf" />
+
 
 ### HU14 – View a shelter's events
 
@@ -276,6 +308,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   5. The shelter's administrator also sees the actions edit (HU16) and delete (HU17). Delete is disabled if the event has already passed.
   6. Any role can view the detail.
   7. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Event Detail
+  <img width="1280" height="832" alt="HU15 Detalle de evento@1x" src="https://github.com/user-attachments/assets/4cd8f4b8-8a74-4088-9d4b-7c8a66b3dd95" />
 
 ### HU16 – Edit an event
 
@@ -290,6 +325,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. If the event or the shelter does not exist, "Event not found" or "Shelter not found" is shown. If the event does not belong to the shelter, "The event is not associated with the shelter" is shown.
   8. Only the shelter administrator sees the edit option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Event Form
+  <img width="1280" height="832" alt="HU12 y HU16 Formulario de evento@1x (1)" src="https://github.com/user-attachments/assets/ea8c8d4a-ee84-4d80-a5ee-f898ca5ae71a" />
 
 ### HU17 – Delete an event
 
@@ -301,6 +339,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   4. If the event or the shelter does not exist, "Event not found" or "Shelter not found" is shown. If the ids are not valid, "Event id is not valid" or "Shelter id is not valid" is shown. If the event does not belong to the shelter, "The event is not associated with the shelter" is shown.
   5. Only the shelter administrator sees the delete option.
   6. Meets CT1 to CT4.
+* **Mock Ups:**
+1. Delete a Event
+  <img width="1280" height="832" alt="HU05 HU11 HU17 HU21 Eliminar@1x" src="https://github.com/user-attachments/assets/69e1c79c-99e0-4eb2-8d9d-2dc654381cc6" />
 
 ## Vaccine
 
@@ -331,6 +372,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   8. When created (201), a confirmation is shown and the vaccine appears in the record.
   9. Only the veterinarian sees the register option.
   10. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Register a Vaccine
+  <img width="1280" height="832" alt="HU19 y HU20 Modal de vacuna@1x" src="https://github.com/user-attachments/assets/9fe14608-491e-45fc-94cf-0b5f9da4ad24" />
 
 ### HU20 – Edit a vaccine
 
@@ -345,6 +389,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   7. If the vaccine or the record does not exist, "Vaccine not found" or "Vaccination record not found" is shown. If the vaccine does not belong to the record, "The vaccine is not associated with the vaccination record" is shown.
   8. Only the veterinarian sees the edit option.
   9. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Edit a Vaccine
+  <img width="1280" height="832" alt="HU19 y HU20 Modal de vacuna@1x (2)" src="https://github.com/user-attachments/assets/7de6ba06-0173-4599-83cf-7548f863dfc0" />
 
 ### HU21 – Delete a vaccine
 
@@ -356,6 +403,9 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   4. If the vaccine or the record does not exist, "Vaccine not found" or "Vaccination record not found" is shown. If the ids are not valid, "Vaccine id is not valid" or "Vaccination record id is not valid" is shown. If the vaccine does not belong to the record, "The vaccine is not associated with the vaccination record" is shown.
   5. Only the shelter administrator sees the delete option.
   6. Meets CT1 to CT4.
+* **Mock Ups:**
+1. Delete a Vaccine
+  <img width="1280" height="832" alt="HU05 HU11 HU17 HU21 Eliminar@1x" src="https://github.com/user-attachments/assets/69e1c79c-99e0-4eb2-8d9d-2dc654381cc6" />
 
 ### HU22 – View vaccines with filters
 
