@@ -1080,3 +1080,94 @@ These criteria are the same as in the previous documents and apply to every stor
 | HU70 | View the List of Veterinarians with Filters | As a shelter user, I want to view veterinarians and filter them by specialization and availability so that I can choose the right professional for a pet. | Andres Ardila | Luna Sandoval |
 | HU71 | Register a Veterinarian at the Shelter | As a shelter administrator, I want to register a veterinarian with their contact information, specialization, and availability so that they can provide care for the shelter's pets. | Andres Ardila | Luna Sandoval |
 | HU72 | Update a Veterinarian's Specialization and Availability | As a shelter administrator, I want to update a veterinarian's specialization and availability so that users can access current information when scheduling appointments. | Andres Ardila | Luna Sandoval |
+
+
+
+
+# User Stories
+
+## Notification
+
+| Element | Description |
+| :--- | :--- |
+| **HU61 - Consult a user's notifications filtered by date** | **As a** user, **I want to** check my notifications and filter them by date range **so that** I can quickly find the shelter notices that interest me. The screen displays the list with message, date, time, channel, and status (sent or pending). |
+| **Acceptance criteria** | - **Given** the user exists, **when** they open the "My Notifications" section, **then** only the notifications belonging to them are displayed.<br>- **Given** the user enters a "From" and/or "To" date, **when** they click FILTER, **then** only notifications within that date range are displayed.<br>- **Given** no notifications match the filters, **when** the search is applied, **then** an empty list is displayed with an informative message.<br>- **Given** the user does not exist, **when** the list is queried, **then** the error message "User not found" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/f6a1ce4b-8614-4bf5-9e8e-17b55442c6c0" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU62 - Schedule a notification for a user** | **As a** shelter user, **I want to** create a notification by specifying the message, content, date, time, and channel (email, SMS, or push) **so that** I can receive reminders through my preferred method. Upon creation, its status is set to "not sent". |
+| **Acceptance criteria** | - **Given** all required fields (message, content, date, time, and channel) are filled out, **when** the user clicks SCHEDULE, **then** the notification is created and associated with the user with a "not sent" status.<br>- **Given** a required field is missing or empty, **when** the user clicks SCHEDULE, **then** the corresponding error message is displayed and the notification is not created.<br>- **Given** the selected channel is not EMAIL, SMS, or PUSH, **when** the form is submitted, **then** the message "Notification channel is not valid" is displayed.<br>- **Given** the user does not exist, **when** attempting to create the notification, **then** the message "User not found" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/c2a66664-643b-4eef-88c9-18b0017afd45" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU63 - Modify or delete a pending notification** | **As a** user, **I want to** edit or delete a notification that has not been sent yet **so that** I can keep my notices updated and avoid unnecessary messages. |
+| **Acceptance criteria** | - **Given** the notification belongs to the user, **when** they modify the fields and click UPDATE, **then** the changes are saved and the updated notification is displayed.<br>- **Given** the notification has already been sent, **when** the user attempts to change its channel, **then** the message "The channel cannot be modified once the notification has been sent" is displayed.<br>- **Given** the notification has not been sent yet, **when** the user clicks DELETE, **then** the notification is deleted and removed from the list.<br>- **Given** the notification has already been sent, **when** the user attempts to delete it, **then** the system prevents it and displays an error message.<br>- **Given** the notification does not belong to the user, **when** they attempt to view, edit, or delete it, **then** the message "The notification does not belong to the given user" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/b9d480df-aaed-4b24-a982-9cfb7ffe9a67" /> |
+
+---
+
+## Review
+
+| Element | Description |
+| :--- | :--- |
+| **HU64 - Display reviews for a pet** | **As a** visitor or adopter, **I want to** check the reviews for a pet, filtering by pet or adopter, **so that** I can learn about other people's experiences before deciding on an adoption. Each review displays rating, comment, author, and date. |
+| **Acceptance criteria** | - **Given** the pet has reviews, **when** the user opens its profile, **then** all reviews are listed with rating, comment, and date.<br>- **Given** the user selects an adopter in the filter and clicks SEARCH, **then** only reviews written by that adopter are displayed.<br>- **Given** no reviews match the filter, **when** the search is performed, **then** a message indicating that no reviews were found is displayed.<br>- **Given** the requested review does not belong to the specified pet, **when** viewing its details, **then** the message "Review not found" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/2b3b797d-e770-4b14-9a54-d0e222172e65" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU65 - Post a review for an adopted pet** | **As an** adopter, **I want to** post a review with a rating from 1 to 5 and a comment about a pet whose adoption has been completed **so that** I can share my experience with the community. |
+| **Acceptance criteria** | - **Given** the adopter has a completed adoption with the pet, **when** they fill out the rating, date, and comment and click PUBLISH, **then** the review is created and appears in the pet's list.<br>- **Given** the rating is not between 1 and 5, **when** the form is submitted, **then** the message "Rating must be between 1 and 5" is displayed.<br>- **Given** the comment, date, or time is missing, **when** the form is submitted, **then** the error message for the missing field is displayed and the review is not created.<br>- **Given** the pet's adoption is not completed, **when** the adopter attempts to review it, **then** the system prevents it and displays an error message.<br>- **Given** the adopter has already reviewed that pet, **when** attempting to post another review, **then** the message "This adopter has already reviewed this pet" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/428ca118-d138-4d8a-a80d-d89b0dcc8304" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU66 - Edit or delete my review** | **As an** adopter who authored a review, **I want to** modify or delete my own review **so that** I can correct my feedback or remove it when necessary. |
+| **Acceptance criteria** | - **Given** the adopter is the author of the review, **when** they change the rating or comment and click SAVE, **then** the review is updated and displayed with the new data.<br>- **Given** the adopter is the author of the review, **when** they click DELETE and confirm, **then** the review is removed from the pet's list.<br>- **Given** the user attempting to edit or delete is not the author, **when** they perform the action, **then** the message "Only the adopter who authored the review can perform this operation" is displayed.<br>- **Given** the new data is invalid (rating out of range or empty fields), **when** they click SAVE, **then** an error message is displayed and the review is not modified. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/62e1ede3-4a84-4a94-9ce3-39f1c0f17335" /> |
+
+---
+
+## VaccinationRecord
+
+| Element | Description |
+| :--- | :--- |
+| **HU67 - Consult a pet's vaccination record** | **As an** adopter or shelter staff member, **I want to** view a pet's vaccination record along with its applied vaccines **so that** I can check its preventive health status. Each vaccine displays name, date of administration, next dose date, and status. |
+| **Acceptance criteria** | - **Given** the pet has a record, **when** the user opens the card from the pet's profile, **then** all its vaccines are shown with name, application date, next dose date, and status.<br>- **Given** the pet does not have a record, **when** the user attempts to view it, **then** the message "Vaccination record not found for that pet" is displayed.<br>- **Given** the record identifier is invalid or non-existent, **when** queried, **then** the corresponding error message is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/60ca7021-b42c-421f-bf67-2f2957c1978b" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU68 - Create a pet's vaccination record** | **As a** shelter staff member, **I want to** create a vaccination record for a registered pet **so that** I can track its vaccines from the moment it enters the shelter. |
+| **Acceptance criteria** | - **Given** the pet exists and does not have a record, **when** the user selects it and clicks CREATE CARD, **then** the vaccination record is created and associated with the pet.<br>- **Given** the pet already has a record, **when** attempting to create another, **then** the message "This pet already has a vaccination record" is displayed.<br>- **Given** no pet is selected, **when** CREATE CARD is clicked, **then** the message "Vaccination record must be associated with an existing pet" is displayed.<br>- **Given** the selected pet does not exist, **when** attempting to create the record, **then** the message "Pet not found" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/8b8421ec-01d8-4321-bfe1-9bb2798877b0" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU69 - Delete a pet's vaccination record** | **As a** shelter administrator, **I want to** delete a pet's vaccination record once it has been adopted **so that** shelter information remains clean and up to date. |
+| **Acceptance criteria** | - **Given** the pet has a completed adoption, **when** the administrator confirms deletion, **then** the record is deleted and no longer displayed.<br>- **Given** the pet is still active in the shelter (without a completed adoption), **when** attempting to delete the record, **then** the message "Vaccination record cannot be deleted while the pet is still active in the shelter" is displayed.<br>- **Given** the administrator clicks CANCEL in the confirmation modal, **then** the record is not modified and the dialog closes.<br>- **Given** the record does not exist, **when** attempting to delete it, **then** the message "Vaccination record not found" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/2ad95206-d07d-46ad-9c66-0995e4104c8f" /> |
+
+---
+
+## Veterinarian
+
+| Element | Description |
+| :--- | :--- |
+| **HU70 - Display veterinarian list with filters** | **As a** shelter user, **I want to** view veterinarians and filter them by specialization and availability **so that** I can choose the right professional for a pet. |
+| **Acceptance criteria** | - **Given** registered veterinarians exist, **when** the user opens the "Veterinarians" section, **then** all veterinarians are displayed with name, specialization, and availability.<br>- **Given** the user selects specialization and/or availability and clicks SEARCH, **then** only veterinarians matching the filters are displayed (case-insensitive).<br>- **Given** no veterinarian matches the filters, **when** searching, **then** a message indicating no results found is displayed.<br>- **Given** the user opens a veterinarian's profile, **then** their associated medical follow-ups and events are also displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/28c59c51-a368-44cb-a037-43063a3a6d03" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU71 - Register a veterinarian at the shelter** | **As a** shelter administrator, **I want to** register a veterinarian with contact details, specialization, and availability **so that** they can provide care to the shelter's pets. |
+| **Acceptance criteria** | - **Given** all required fields (first name, last name, email, phone, specialization, availability) are filled, **when** the administrator clicks REGISTER, **then** the veterinarian is created and added to the list.<br>- **Given** a required field is missing, **when** REGISTER is clicked, **then** the error message for the missing field is displayed and no record is created.<br>- **Given** the email is already registered by another user, **when** REGISTER is clicked, **then** the system prevents registration and displays an error message.<br>- **Given** an associated shelter does not exist, **when** REGISTER is clicked, **then** the message "The shelter must be an existing shelter" is displayed. |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/0e6a590d-f436-4502-8344-c81b0e6c28fe" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU72 - Update a veterinarian's specialization and availability** | **As a** shelter administrator, **I want to** update a veterinarian's specialization and availability **so that** users see up-to-date information when scheduling appointments. |
+| **Acceptance criteria** | - **Given** the veterinarian exists, **when** the administrator modifies specialization and/or availability and clicks SAVE, **then** changes are saved and updated in their profile.<br>- **Given** specialization or availability is left empty, **when** SAVE is clicked, **then** the corresponding error message is displayed and the record is not modified.<br>- **Given** the veterinarian does not exist, **when** attempting an update, **then** the message "Veterinarian not found" is displayed.<br>- **Given** other personal details are edited, **then** the form does not allow modifying them (only specialization and availability). |
+| **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/fb8b83e6-2a09-4e73-ab55-1a57835cf610" /> |
