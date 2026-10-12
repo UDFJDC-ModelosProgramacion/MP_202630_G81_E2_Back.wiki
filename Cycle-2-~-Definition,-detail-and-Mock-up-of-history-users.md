@@ -605,6 +605,13 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>The veterinarian and the shelter administrator can use this view.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Filter's view</li>
+<img width="700" height="395" alt="image" src="https://github.com/user-attachments/assets/720791d0-68c3-4c02-885a-187ab62003f3" />
+
+<li>Empty results</li>
+<img width="699" height="392" alt="image" src="https://github.com/user-attachments/assets/6c590d01-0cec-48d6-baa7-8abcc017e83b" />
+
 </li>
 </ul>
 <h2>TrialCohabitationRequest</h2>
