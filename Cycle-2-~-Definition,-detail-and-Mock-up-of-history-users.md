@@ -699,8 +699,6 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 
 # User Stories Definition: Adopter, FollowUp, Photo, TrialCohabitation
 
-> Draft. Numbering continues after HU40. Backend messages, status values and role rules are assumptions based on the business rules of each entity and must be checked against the real backend before closing the stories.
-
 ## Adopter
 
 | ID | Name | Summary | Details | Reviews |
