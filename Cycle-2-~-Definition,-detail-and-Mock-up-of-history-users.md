@@ -1318,3 +1318,157 @@ These criteria are the same as in the previous documents and apply to every stor
 | **HU72 - Update a veterinarian's specialization and availability** | **As a** shelter administrator, **I want to** update a veterinarian's specialization and availability **so that** users see up-to-date information when scheduling appointments. |
 | **Acceptance criteria** | - **Given** the veterinarian exists, **when** the administrator modifies specialization and/or availability and clicks SAVE, **then** changes are saved and updated in their profile.<br>- **Given** specialization or availability is left empty, **when** SAVE is clicked, **then** the corresponding error message is displayed and the record is not modified.<br>- **Given** the veterinarian does not exist, **when** attempting an update, **then** the message "Veterinarian not found" is displayed.<br>- **Given** other personal details are edited, **then** the form does not allow modifying them (only specialization and availability). |
 | **Mockup** | <img width="813" height="528" alt="image" src="https://github.com/user-attachments/assets/fb8b83e6-2a09-4e73-ab55-1a57835cf610" /> |
+
+---
+
+# User Stories Definition: User, Message, AdoptionRequest, Return
+
+## User
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU73 | Register a New User | As a new visitor, I want to register an account with my personal information and secure password so that I can access the pet adoption platform. | Anggel Leal | Pendiente |
+| HU74 | View and Update User Profile | As an authenticated user, I want to view and edit my personal contact information so that my profile remains accurate and up to date. | Anggel Leal | Pendiente |
+| HU75 | Display User Directory with Filters | As a system administrator, I want to view all registered users and filter them by role or status so that I can manage platform accounts efficiently. | Anggel Leal | Pendiente |
+| HU76 | Deactivate or Delete User Account | As a system administrator, I want to remove or deactivate an inactive user account so that platform records remain clean and secure. | Anggel Leal | Pendiente |
+
+## Message
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU77 | Send Message Between Users | As an adopter or shelter member, I want to send a direct message to another user so that I can communicate questions or updates about an adoption. | Anggel Leal | Pendiente |
+| HU78 | View Conversation Inbox | As a user, I want to view my conversation history and inbox so that I can track all messages sent and received. | Anggel Leal | Pendiente |
+| HU79 | Mark Message as Read | As a recipient of a message, I want to mark unread messages as read so that I can keep track of pending inquiries. | Anggel Leal | Pendiente |
+| HU80 | Delete Message Logically | As a conversation participant, I want to delete a message from my conversation view so that it no longer clutters my chat history. | Anggel Leal | Pendiente |
+
+## AdoptionRequest
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU81 | Submit an Adoption Request | As an adopter, I want to submit an adoption request for an available pet including my justification so that the shelter can evaluate my application. | Anggel Leal | Pendiente |
+| HU82 | View My Adoption Requests | As an adopter, I want to view the list and real-time status of all my submitted adoption requests so that I can track their review progress. | Anggel Leal | Pendiente |
+| HU83 | Review and Process Adoption Request | As a shelter administrator, I want to approve or reject pending adoption requests so that the pet can proceed to the adoption or trial stage. | Anggel Leal | Pendiente |
+| HU84 | Cancel Pending Adoption Request | As an adopter, I want to cancel a request that is still in pending status so that the shelter knows I will not proceed with the adoption. | Anggel Leal | Pendiente |
+
+## Return
+
+| ID | Name | Description | Specified By | Reviewed By |
+| --- | --- | --- | --- | --- |
+| HU85 | Register a Pet Return | As an adopter or shelter manager, I want to register the return of an adopted pet with a detailed justification so that the shelter can process its re-entry. | Anggel Leal | Pendiente |
+| HU86 | Consult Pet Returns List | As a shelter administrator, I want to view all pet returns with filter options so that I can monitor return rates and animal welfare. | Anggel Leal | Pendiente |
+| HU87 | View Pet Return Details | As a shelter staff member, I want to inspect the complete details and history of a return record so that I can evaluate the pet's condition. | Anggel Leal | Pendiente |
+| HU88 | Update Return Reason and Finalize Re-entry | As a shelter administrator, I want to update the return reason and finalize the return process so that the pet becomes available for re-adoption. | Anggel Leal | Pendiente |
+
+---
+
+# User Stories Detail and Mock up: User, Message, AdoptionRequest, Return
+
+## User
+
+| Element | Description |
+| :--- | :--- |
+| **HU73 - Register a New User** | **As a** new visitor, **I want to** register an account with my personal information and secure password **so that** I can access the pet adoption platform. |
+| **Acceptance criteria** | - **Given** all required fields (first name, last name, email, password, phone) are provided with valid formats, **when** the user clicks "Crear cuenta", **then** a new user record is created with HTTP 201 Created and the user is redirected.<br>- **Given** the email address is already registered in the system, **when** the user submits the registration form, **then** the system prevents creation and displays the error message "El correo ya está registrado".<br>- **Given** the entered password is shorter than 8 characters, **when** submitting the form, **then** an error message "La contraseña debe tener al menos 8 caracteres" is displayed.<br>- **Given** any mandatory field is missing, **when** the form is submitted, **then** validation errors are displayed for each missing field. |
+| **Mockup** | <img width="2560" height="1664" alt="HU73" src="https://github.com/user-attachments/assets/b14e1cc4-7b3b-464f-a7fd-ef7fd3088f49" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU74 - View and Update User Profile** | **As an** authenticated user, **I want to** view and edit my personal contact information **so that** my profile remains accurate and up to date. |
+| **Acceptance criteria** | - **Given** the user is authenticated, **when** they open their profile page, **then** their personal details (name, email, phone, role) are loaded and displayed.<br>- **Given** the user modifies valid contact information (phone, names) and clicks "Guardar Cambios", **then** the changes are saved and a confirmation message is shown.<br>- **Given** the user enters an invalid email format or empty required fields, **when** clicking "Guardar Cambios", **then** the system displays the corresponding validation error without saving.<br>- **Given** the user cancels the editing process, **then** all unsaved modifications are discarded. |
+| **Mockup** | <img width="2560" height="1664" alt="HU74" src="https://github.com/user-attachments/assets/cecd8170-9ca9-404e-aca7-fa172fe2ddca" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU75 - Display User Directory with Filters** | **As a** system administrator, **I want to** view all registered users and filter them by role or status **so that** I can manage platform accounts efficiently. |
+| **Acceptance criteria** | - **Given** registered users exist in the system, **when** the administrator accesses the user management directory, **then** all users are listed with their full name, email, phone, role, and status.<br>- **Given** the administrator filters by role (Adopter, Shelter Admin, Veterinarian) or searches by name/email, **when** applying the filter, **then** only matching user records are displayed.<br>- **Given** no users match the search criteria, **when** searching, **then** a message indicating that no users were found is displayed.<br>- **Given** the user lacks administrative privileges, **when** attempting to access the directory, **then** access is denied with an HTTP 403 Forbidden error. |
+| **Mockup** | <img width="2560" height="1664" alt="HU75" src="https://github.com/user-attachments/assets/4e75f1f2-0b59-41f7-ad34-67e31c89eb5a" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU76 - Deactivate or Delete User Account** | **As a** system administrator, **I want to** remove or deactivate an inactive user account **so that** platform records remain clean and secure. |
+| **Acceptance criteria** | - **Given** an existing user account with no active dependencies, **when** the administrator confirms deletion, **then** the account is removed with HTTP 204 No Content.<br>- **Given** the user has associated active messages or adoption processes, **when** attempting deletion, **then** the system prevents deletion and returns an HTTP 412 Precondition Failed explaining the dependency.<br>- **Given** the administrator clicks "Cancelar" in the confirmation modal, **then** the account is not deleted and remains active.<br>- **Given** the target user does not exist in the database, **when** attempting deletion, **then** an HTTP 404 Not Found error is returned. |
+| **Mockup** | <img width="2560" height="1664" alt="HU76" src="https://github.com/user-attachments/assets/6c3e5ff4-ad6e-41df-8d2b-3ac0a87b47f5" /> |
+
+---
+
+## Message
+
+| Element | Description |
+| :--- | :--- |
+| **HU77 - Send Message Between Users** | **As an** adopter or shelter member, **I want to** send a direct message to another user **so that** I can communicate questions or updates about an adoption. |
+| **Acceptance criteria** | - **Given** valid sender, receiver, and content (1 to 1000 characters), **when** the user clicks "Enviar Mensaje", **then** the message is saved with timestamp, read status false, and returns HTTP 201 Created.<br>- **Given** the message text is empty or exceeds 1000 characters, **when** sending, **then** the system displays a validation error and prevents delivery.<br>- **Given** the recipient user does not exist, **when** attempting to send, **then** the system displays an error indicating the recipient was not found.<br>- **Given** a user attempts to send a message to themselves, **when** submitting, **then** the system rejects the operation with an error. |
+| **Mockup** | <img width="2560" height="1664" alt="HU77" src="https://github.com/user-attachments/assets/81f23c97-d082-4f96-86e4-1dea5fd56ee9" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU78 - View Conversation Inbox** | **As a** user, **I want to** view my conversation history and inbox **so that** I can track all messages sent and received. |
+| **Acceptance criteria** | - **Given** the authenticated user, **when** accessing the messages section, **then** all active conversations are displayed ordered by most recent message.<br>- **Given** unread messages exist in a conversation, **when** viewing the list, **then** an unread badge indicator is shown.<br>- **Given** the user selects a conversation, **when** opening the thread, **then** all messages exchanged between both users are displayed chronologically.<br>- **Given** the user has no conversations, **when** opening the section, **then** an empty state illustration with an informative notice is shown. |
+| **Mockup** | <img width="1279" height="832" alt="HU78" src="https://github.com/user-attachments/assets/f1ef9a9d-88b4-4d79-9e0e-c9368635d5dc" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU79 - Mark Message as Read** | **As a** recipient of a message, **I want to** mark unread messages as read **so that** I can keep track of pending inquiries. |
+| **Acceptance criteria** | - **Given** an unread message where the user is the recipient, **when** the user opens or views the message thread, **then** its status updates to read (`isRead: true`).<br>- **Given** the user is the sender of the message, **when** attempting to mark it as read, **then** the system does not allow changing the status.<br>- **Given** the message does not exist, **when** updating its read state, **then** an HTTP 404 Not Found error is returned.<br>- **Given** the message is already marked as read, **when** opened again, **then** its state remains read without throwing errors. |
+| **Mockup** | <img width="1279" height="832" alt="HU79" src="https://github.com/user-attachments/assets/55957b26-57ba-4eb9-8b95-880fc179220c" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU80 - Delete Message Logically** | **As a** conversation participant, **I want to** delete a message from my conversation view **so that** it no longer clutters my chat history. |
+| **Acceptance criteria** | - **Given** a message in the conversation, **when** the user clicks "Eliminar mensaje" and confirms, **then** the message is logically hidden for that user (`deletedBySender` or `deletedByReceiver: true`).<br>- **Given** both sender and receiver have logically deleted the message, **then** the message is permanently cleaned from the database.<br>- **Given** the user is neither the sender nor the recipient of the message, **when** attempting to delete it, **then** access is denied.<br>- **Given** the user cancels the deletion dialog, **then** the message remains unchanged in the conversation. |
+| **Mockup** | <img width="1279" height="832" alt="HU80" src="https://github.com/user-attachments/assets/08bf0a5e-631a-41d6-9a8c-74ba9c5f5793" /> |
+
+---
+
+## AdoptionRequest
+
+| Element | Description |
+| :--- | :--- |
+| **HU81 - Submit an Adoption Request** | **As an** adopter, **I want to** submit an adoption request for an available pet including my justification **so that** the shelter can evaluate my application. |
+| **Acceptance criteria** | - **Given** an available pet and a registered adopter, **when** the adopter submits the form with motivation/justification, **then** a new request is created with status PENDING and HTTP 201 Created.<br>- **Given** the adopter already has an active pending request for the same pet, **when** submitting again, **then** the system prevents submission with an HTTP 412 Precondition Failed error.<br>- **Given** the justification field is empty, **when** submitting, **then** a validation error message is shown.<br>- **Given** the requested pet does not exist or is already adopted, **when** submitting, **then** the system rejects the request with an explanatory message. |
+| **Mockup** | <img width="1279" height="832" alt="HU81" src="https://github.com/user-attachments/assets/8cda0bf6-07a4-4c78-8184-8aa4849b4eb1" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU82 - View My Adoption Requests** | **As an** adopter, **I want to** view the list and real-time status of all my submitted adoption requests **so that** I can track their review progress. |
+| **Acceptance criteria** | - **Given** the authenticated adopter has submitted requests, **when** navigating to "Mis Solicitudes", **then** all their requests are listed with pet details, date, and current status (PENDING, APPROVED, REJECTED).<br>- **Given** a request is selected, **when** clicking on it, **then** full application details and shelter comments are shown.<br>- **Given** the adopter has not submitted any adoption requests, **when** accessing the view, **then** a message indicating no requests have been submitted is displayed.<br>- **Given** network or server connectivity issues occur, **when** querying the list, **then** an appropriate error feedback notification is displayed. |
+| **Mockup** | <img width="1279" height="832" alt="HU82" src="https://github.com/user-attachments/assets/c67194bb-8b2b-41a9-9ae6-a62d59aea60a" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU83 - Review and Process Adoption Request** | **As a** shelter administrator, **I want to** approve or reject pending adoption requests **so that** the pet can proceed to the adoption or trial stage. |
+| **Acceptance criteria** | - **Given** a request in PENDING status, **when** the administrator reviews the application and clicks "Aprobar", **then** the status updates to APPROVED and a notification is sent to the adopter.<br>- **Given** a request in PENDING status, **when** the administrator selects "Rechazar" and provides feedback, **then** the status updates to REJECTED.<br>- **Given** a request is already in APPROVED or REJECTED status, **when** attempting to revert it back to PENDING, **then** the system rejects the operation with an HTTP 412 Precondition Failed error.<br>- **Given** the request ID does not exist, **when** updating its status, **then** an HTTP 404 Not Found error is returned. |
+| **Mockup** | <img width="1279" height="832" alt="HU83" src="https://github.com/user-attachments/assets/d0a530c8-5810-4676-a721-a63f231c4d99" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU84 - Cancel Pending Adoption Request** | **As an** adopter, **I want to** cancel a request that is still in pending status **so that** the shelter knows I will not proceed with the adoption. |
+| **Acceptance criteria** | - **Given** an adoption request belonging to the adopter in PENDING status, **when** the user clicks "Cancelar Solicitud" and confirms, **then** the request is deleted or canceled with HTTP 204 No Content.<br>- **Given** the adoption request has already been APPROVED or REJECTED, **when** attempting cancellation, **then** the system prevents deletion with an HTTP 412 Precondition Failed error.<br>- **Given** the user cancels the confirmation modal, **then** the request remains intact in PENDING status.<br>- **Given** the user attempting cancellation is not the owner of the request, **then** access is denied with an HTTP 403 Forbidden error. |
+| **Mockup** | <img width="1279" height="832" alt="HU84" src="https://github.com/user-attachments/assets/308b0338-5494-4435-b984-abc09cf7d565" /> |
+
+---
+
+## Return
+
+| Element | Description |
+| :--- | :--- |
+| **HU85 - Register a Pet Return** | **As an** adopter or shelter manager, **I want to** register the return of an adopted pet with a detailed justification **so that** the shelter can process its re-entry. |
+| **Acceptance criteria** | - **Given** an adoption in FINALIZED status and a valid justification, **when** the user submits the return form, **then** the return record is created with HTTP 201 Created and the pet status is updated for re-entry.<br>- **Given** the pet has already been registered as returned, **when** attempting to create another return for the same adoption, **then** the system rejects it with an HTTP 412 Precondition Failed error.<br>- **Given** the adoption is not yet FINALIZED (e.g. in trial or pending), **when** attempting to register a return, **then** the system returns an error.<br>- **Given** the justification field is empty, **when** submitting the form, **then** a validation error message is displayed. |
+| **Mockup** | <img width="1279" height="832" alt="HU85" src="https://github.com/user-attachments/assets/6c57a270-24f0-491f-b385-4dfd3e22ce4d" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU86 - Consult Pet Returns List** | **As a** shelter administrator, **I want to** view all pet returns with filter options **so that** I can monitor return rates and animal welfare. |
+| **Acceptance criteria** | - **Given** return records exist in the shelter, **when** the administrator accesses the returns section, **then** all return entries are displayed with pet name, adopter, return date, and reason.<br>- **Given** the administrator filters by pet name or date range, **when** applying the filter, **then** only matching return records are displayed.<br>- **Given** no return records match the applied filters, **when** searching, **then** an empty state with an informative message is displayed.<br>- **Given** the user does not have shelter administrator permissions, **when** requesting the list, **then** access is denied. |
+| **Mockup** | <img width="1279" height="832" alt="HU86" src="https://github.com/user-attachments/assets/2cd63640-d35e-46d5-8ec3-a4c0e216188e" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU87 - View Pet Return Details** | **As a** shelter staff member, **I want to** inspect the complete details and history of a return record **so that** I can evaluate the pet's condition. |
+| **Acceptance criteria** | - **Given** an existing return record, **when** the user selects it from the list, **then** complete information is displayed (adoption history, adopter profile, pet profile, detailed reason, and date).<br>- **Given** the return record identifier does not exist, **when** querying the details, **then** the system displays an HTTP 404 Not Found error.<br>- **Given** medical or behavioural notes are attached to the return, **when** viewing details, **then** those observations are presented clearly. |
+| **Mockup** | <img width="1279" height="832" alt="HU87" src="https://github.com/user-attachments/assets/2339d71c-51fd-4a1f-8c44-a8168b38827a" /> |
+
+| Element | Description |
+| :--- | :--- |
+| **HU88 - Update Return Reason and Finalize Re-entry** | **As a** shelter administrator, **I want to** update the return reason and finalize the return process **so that** the pet becomes available for re-adoption. |
+| **Acceptance criteria** | - **Given** an existing return record and updated justification notes, **when** the administrator clicks "Guardar Cambios", **then** the record is updated with HTTP 200 OK.<br>- **Given** the administrator confirms the pet's physical re-entry, **when** finalizing the process, **then** the pet's shelter status updates to AVAILABLE for adoption.<br>- **Given** the user attempts to delete a return record, **when** sending the request, **then** the system prevents deletion with an HTTP 412 Precondition Failed to preserve historical audit traceability.<br>- **Given** the return record does not exist, **when** attempting an update, **then** an HTTP 404 Not Found error is returned. |
+| **Mockup** | <img width="1279" height="832" alt="HU88" src="https://github.com/user-attachments/assets/7c6ab337-b1e6-47f4-97c3-d1562ff21eea" /> |
