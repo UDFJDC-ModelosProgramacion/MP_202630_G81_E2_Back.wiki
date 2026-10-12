@@ -632,6 +632,16 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 <li>Only the adopter sees the register option.</li>
 <li>Meets CT1 to CT4.</li>
 </ol>
+
+<li>Submit a trial cohabitation request</li>
+<img width="693" height="391" alt="image" src="https://github.com/user-attachments/assets/88cf3d0c-0ca1-495c-b4bc-782cee02fd61" />
+
+<li>Error message</li>
+<img width="700" height="393" alt="image" src="https://github.com/user-attachments/assets/c2966c08-3288-4661-81d4-7eac9b700964" />
+
+<li>Request completed</li>
+<img width="696" height="390" alt="image" src="https://github.com/user-attachments/assets/0f173838-8dc8-4f5c-9af4-126c57c26678" />
+
 </li>
 </ul>
 <h3>HU30 – View my trial cohabitation requests</h3>
