@@ -97,9 +97,10 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
   1. List of shelters (without shelter registrations).
   <img width="1280" height="832" alt="Desktop - Screen - HU02 Sin refugios registrados" src="https://github.com/user-attachments/assets/4d010870-af2d-4520-a78a-b3955d9b70db" />
   2. List of Shelters
- 
+  <img width="1280" height="832" alt="Desktop - Screen - HU02 Lista de Refugios" src="https://github.com/user-attachments/assets/5899f0b6-53a3-446f-b2c9-0940e4c46305" />
   3. Selected Shelter specifications
-  
+  <img width="1280" height="832" alt="Desktop - Screen - HU03 Sin mascotas y sin eventos" src="https://github.com/user-attachments/assets/27595607-37c8-4ebd-9e81-7ecd681a3cca" />
+
 
 ### HU03 – View shelter details
 
