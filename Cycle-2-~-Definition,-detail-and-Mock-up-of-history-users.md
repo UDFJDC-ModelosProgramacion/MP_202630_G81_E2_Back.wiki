@@ -685,3 +685,342 @@ HU28 | View medical events with filters | As a veterinarian, I want to filter me
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
+
+# User Stories Definition: Adopter, FollowUp, Photo, TrialCohabitation
+
+> Draft. Numbering continues after HU40. Backend messages, status values and role rules are assumptions based on the business rules of each entity and must be checked against the real backend before closing the stories.
+
+## Adopter
+
+| ID | Name | Summary | Details | Reviews |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU41** | Register an adopter | As a visitor, I want to register as an adopter with my personal details, housing type and household information so that I can request trial cohabitations and adoptions. | Alejandro Escobar Barrios | |
+| **HU42** | View the list of adopters | As a shelter administrator, I want to view the adopters who have requested one of my shelter's pets so that I can review and manage their requests. | Alejandro Escobar Barrios | |
+| **HU43** | View adopter details | As a shelter administrator, I want to view an adopter's details, including their housing type and adoption history, so that I can evaluate whether they are suitable for a pet. | Alejandro Escobar Barrios | |
+| **HU44** | Edit an adopter | As an adopter, I want to edit my personal details, address and household information so that my profile stays up to date. | Alejandro Escobar Barrios | |
+| **HU45** | Delete an adopter | As an adopter, I want to delete my account so that my personal information no longer appears on the platform. | Alejandro Escobar Barrios | |
+
+## FollowUp
+
+| ID | Name | Summary | Details | Reviews |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU46** | Register a follow-up | As a veterinarian assigned to an adoption, I want to register a post-adoption follow-up with its date, observations and the pet's condition so that I can keep track of the animal's well-being. | Alejandro Escobar Barrios | |
+| **HU47** | View the follow-ups of an adopted pet | As a shelter administrator, I want to view all the follow-ups of an adopted pet so that I can monitor its status over time. | Alejandro Escobar Barrios | |
+| **HU48** | View my adopted pet's follow-ups | As an adopter, I want to view the follow-ups registered for my adopted pet so that I know its health status and upcoming check-ups. | Alejandro Escobar Barrios | |
+| **HU49** | Edit a follow-up | As a veterinarian, I want to edit a follow-up I registered so that its information stays accurate. | Alejandro Escobar Barrios | |
+| **HU50** | Delete a follow-up | As a veterinarian, I want to delete a follow-up registered by mistake so that the pet's record stays correct. | Alejandro Escobar Barrios | |
+
+## Photo
+
+| ID | Name | Summary | Details | Reviews |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU51** | Upload a pet photo | As a shelter administrator, I want to upload photos to a pet's profile so that adopters can see how the pet looks. | Alejandro Escobar Barrios | |
+| **HU52** | View a pet's photo gallery | As an adopter, I want to view all the photos of a pet so that I can get to know it better before adopting. | Alejandro Escobar Barrios | |
+| **HU53** | Update an adopted pet's photo | As an adopter, I want to upload updated photos of my adopted pet so that the shelter and the veterinarian can see how it is doing. | Alejandro Escobar Barrios | |
+| **HU54** | Upload shelter photos | As a shelter administrator, I want to upload photos of my shelter's premises so that visitors can get to know the facilities. | Alejandro Escobar Barrios | |
+| **HU55** | Delete a photo | As a shelter administrator, I want to delete a photo that is outdated or inappropriate so that only relevant images appear on the platform. | Alejandro Escobar Barrios | |
+
+## TrialCohabitation
+
+| ID | Name | Summary | Details | Reviews |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU56** | View my trial cohabitations | As an adopter, I want to view my trial cohabitations, including their dates and status, so that I know what is pending. | Alejandro Escobar Barrios | |
+| **HU57** | View my shelter's trial cohabitations | As a shelter administrator, I want to view the trial cohabitations of my shelter's pets, filtered by status and pet, so that I can follow them up. | Alejandro Escobar Barrios | |
+| **HU58** | View trial cohabitation details | As an adopter or shelter administrator, I want to view a trial cohabitation's details so that I know the pet, the period and the conditions to follow. | Alejandro Escobar Barrios | |
+| **HU59** | Finish a trial cohabitation | As an adopter, I want to decide at the end of the trial period whether to continue with the adoption or return the pet so that the process is formally closed. | Alejandro Escobar Barrios | |
+| **HU60** | Cancel a trial cohabitation | As an adopter, I want to cancel a trial cohabitation that has not started so that the pet becomes available for other adopters. | Alejandro Escobar Barrios | |
+
+---
+
+# User Stories Detail: Adopter, FollowUp, Photo, TrialCohabitation
+
+**Detailed by:** Alejandro Escobar Barrios
+**Reviewed by:**
+
+## Cross-cutting criteria
+
+These criteria are the same as in the previous documents and apply to every story. Each story references them as CT1 to CT4.
+
+* **CT1. Backend errors:** 404 and 412 responses are shown with the message returned by the backend (`apierror.message`) in a visible alert. The form keeps what the user typed.
+* **CT2. Screen states:** A loading indicator is shown while data is fetched. An empty list shows an explanatory message, because the backend answers 200 with an empty list rather than a message.
+* **CT3. Role permissions:** Create, edit and delete actions are only shown to the roles authorized in each story. Every delete action asks for confirmation.
+* **CT4. Forms:** Required fields are marked and validated on the client before submitting. The backend still validates. Dates are shown as a day, without time.
+
+## Adopter
+
+### HU41 – Register an adopter
+
+* **Description:** As a visitor, I want to register as an adopter with my personal details, housing type and household information so that I can request trial cohabitations and adoptions.
+
+* **Acceptance criteria:**
+  1. The form asks for full name, email, phone, address, city, housing type, whether there are children at home and whether there are other pets at home. All are required and marked as such.
+  2. The housing type is chosen from a list with fixed values (house or apartment). The children and other pets questions are answered with yes or no. These values match the filters of the pet search (HU07), so the shelter can compare them.
+  3. If a required field is missing, the backend message (for example "Full name cannot be null or empty", "Email cannot be null or empty" or "Housing type cannot be null or empty") appears next to the field.
+  4. If the email is already used, "The email is already registered for another adopter" is shown on the email field.
+  5. When created (201), a confirmation is shown and the user is redirected to the pet search (HU07).
+  6. Only visitors without an adopter profile see the register option.
+  7. Meets CT1 to CT4.
+  
+  
+
+### ![Wireframes de registro en PawHome](/home/alexe/Descargas/Wireframes de registro en PawHome.png)HU42 – View the list of adopters
+
+* **Description:** As a shelter administrator, I want to view the adopters who have requested one of my shelter's pets so that I can review and manage their requests.
+* **Acceptance criteria:**
+  1. Only the adopters with at least one request for a pet of the administrator's shelter are listed. Each one shows name, city, housing type and the number of requests.
+  2. The list is sorted by name. An optional filter by name is available, compared as exact text ignoring case.
+  3. If no adopter has requested a pet, "No adopters have requested your shelter's pets yet" is shown. If the filter matches none, "No adopters found with that name" and a button to clear it are shown.
+  4. Selecting an adopter opens their detail (HU43).
+  5. The screen needs to know which shelter belongs to the administrator from the authenticated user.
+  6. Only the shelter administrator can access this view.
+  7. Meets CT1 to CT4.
+
+### HU43 – View adopter details
+
+* **Description:** As a shelter administrator, I want to view an adopter's details, including their housing type and adoption history, so that I can evaluate whether they are suitable for a pet.
+* **Acceptance criteria:**
+  1. Full name, email, phone, address, city, housing type, children at home and other pets at home are shown.
+  2. The adopter's requests with their pets and status (HU30 and HU31) and their adoptions (HU36) are listed in their own sections, each with a link to its detail. If a section is empty, it shows its own message, for example "This adopter has no adoptions yet".
+  3. If the adopter does not exist, the 404 "Adopter not found" is shown. If the id is not valid, "Adopter id is not valid" is shown.
+  4. An administrator can only view adopters who have requested a pet of their shelter. Otherwise, the backend message is shown.
+  5. The adopter can open their own profile from the edit option (HU44).
+  6. Meets CT1 to CT4.
+
+### HU44 – Edit an adopter
+
+* **Description:** As an adopter, I want to edit my personal details, address and household information so that my profile stays up to date.
+* **Acceptance criteria:**
+  1. The form is prefilled with the current data. The required fields are the same as in HU41.
+  2. If a required field is missing, the backend message is shown next to the field, for example "Full name cannot be null or empty".
+  3. If the email is already used by another adopter, "The email is already registered for another adopter" is shown. The adopter being edited does not count as a duplicate.
+  4. When saved (200), a confirmation and the updated profile are shown. The adopter's requests, trial cohabitations, adoptions and reviews are kept.
+  5. If the adopter does not exist, the 404 "Adopter not found" is shown. If the id is not valid, "Adopter id is not valid" is shown.
+  6. An adopter can only edit their own profile.
+  7. Meets CT1 to CT4.
+
+### HU45 – Delete an adopter
+
+* **Description:** As an adopter, I want to delete my account so that my personal information no longer appears on the platform.
+* **Acceptance criteria:**
+  1. Pressing delete opens a confirmation with the adopter's name that warns the action cannot be undone.
+  2. If it is deleted (204), a confirmation is shown, the session is closed and the user returns to the home page.
+  3. If the adopter has an open request or an active trial cohabitation, "An adopter with an open request or an active trial cohabitation cannot be deleted" is shown, with links to HU30 and HU56.
+  4. If the adopter has an active adoption, "An adopter with an active adoption cannot be deleted" is shown.
+  5. If the adopter has history, "An adopter with associated history cannot be deleted, in order to maintain traceability" is shown. For that reason only adopters who never made a request can be deleted.
+  6. If the adopter does not exist, the 404 "Adopter not found" is shown. If the id is not valid, "Adopter id is not valid" is shown.
+  7. Only the adopter sees the delete option, and only for their own account.
+  8. Meets CT1 to CT4.
+
+## FollowUp
+
+### HU46 – Register a follow-up
+
+* **Description:** As a veterinarian assigned to an adoption, I want to register a post-adoption follow-up with its date, observations and the pet's condition so that I can keep track of the animal's well-being.
+* **Acceptance criteria:**
+  1. From the adoption detail (HU37), the form asks for date, observations and the pet's condition, all required and marked as such. The next check-up date is optional.
+  2. The pet's condition is chosen from a list with fixed values (for example healthy, under treatment, needs attention).
+  3. The follow-up is linked to the adoption (the front sends `adoption.id`). If the adoption does not exist, the 404 "Adoption not found" is shown.
+  4. The follow-up date cannot be in the future. The date picker stops at today and, if a future date is sent, "Follow-up date cannot be a future date" is shown. It also cannot be earlier than the adoption date: "Follow-up date cannot be earlier than the adoption date".
+  5. The next check-up must be later than the follow-up date. If it is not, "Next check-up must be a date later than follow-up date" is shown.
+  6. If a required field is missing, the backend message (for example "Date cannot be null", "Observations cannot be null or empty" or "Pet condition cannot be null or empty") appears next to the field.
+  7. If the adoption already has a follow-up on the same date, "This adoption already has a follow-up on the same date" is shown.
+  8. Follow-ups can only be registered for adoptions with the status "Active". Otherwise, "Follow-ups can only be registered for an active adoption" is shown.
+  9. When created (201), a confirmation is shown and the follow-up appears in the adoption's list (HU47 and HU48). If a next check-up was entered, the adopter receives a notification about it.
+  10. Only the veterinarian assigned to the adoption sees the register option.
+  11. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Registration of a follow-up.
+  2. Confirmation of registration.
+  3. Error in registration.
+
+### HU47 – View the follow-ups of an adopted pet
+
+* **Description:** As a shelter administrator, I want to view all the follow-ups of an adopted pet so that I can monitor its status over time.
+* **Acceptance criteria:**
+  1. From the adoption detail (HU37), the follow-ups are listed sorted by date, most recent first. Each one shows date, pet's condition, a short observation and the next check-up.
+  2. The pet's condition is shown with text and not only color.
+  3. If the adoption has no follow-ups, "This adoption has no registered follow-ups yet" is shown.
+  4. If the adoption does not exist, the 404 "Adoption not found" is shown. If the id is not valid, "Adoption id is not valid" is shown.
+  5. An administrator can only view the follow-ups of their shelter's adoptions. Otherwise, the backend message is shown.
+  6. Selecting a follow-up shows its full detail. If it does not exist, the 404 "Follow-up not found" is shown. If it does not belong to the adoption, "The follow-up is not associated with the adoption" is shown.
+  7. The assigned veterinarian also sees the actions register (HU46), edit (HU49) and delete (HU50).
+  8. Meets CT1 to CT4.
+
+### HU48 – View my adopted pet's follow-ups
+
+* **Description:** As an adopter, I want to view the follow-ups registered for my adopted pet so that I know its health status and upcoming check-ups.
+* **Acceptance criteria:**
+  1. From my adoptions (HU36), I select an adoption and see its follow-ups sorted by date, most recent first. Each one shows date, pet's condition, observations and next check-up.
+  2. The upcoming check-up is highlighted at the top. If the date has already passed, an "Overdue" label is shown.
+  3. If the adoption has no follow-ups, "Your pet has no registered follow-ups yet" is shown.
+  4. An adopter can only view the follow-ups of their own adoptions. Otherwise, the backend message is shown.
+  5. If the adoption does not exist, the 404 "Adoption not found" is shown. If the id is not valid, "Adoption id is not valid" is shown.
+  6. The adopter can only read the follow-ups. Register, edit and delete are not shown. New medical information is reported through the medical events (HU23).
+  7. Only the adopter of the adoption can access this view.
+  8. Meets CT1 to CT4.
+
+### HU49 – Edit a follow-up
+
+* **Description:** As a veterinarian, I want to edit a follow-up I registered so that its information stays accurate.
+* **Acceptance criteria:**
+  1. The form is prefilled. Observations, pet's condition and next check-up can be edited. The date is shown but disabled.
+  2. Observations and pet's condition are required. If one is missing, "Observations cannot be null or empty" or "Pet condition cannot be null or empty" is shown next to the field.
+  3. If another date were sent anyway, "Follow-up date cannot be modified once the follow-up has been created" is shown. The form explains that, if the date was a mistake, the follow-up must be deleted and registered again.
+  4. The next check-up must remain later than the follow-up date. If it is not, "Next check-up must remain later than follow-up date" is shown. It can also be left empty.
+  5. The follow-up keeps belonging to the same adoption, which cannot be changed.
+  6. When saved (200), a confirmation and the updated follow-up are shown.
+  7. If the follow-up or the adoption does not exist, "Follow-up not found" or "Adoption not found" is shown. If the follow-up does not belong to the adoption, "The follow-up is not associated with the adoption" is shown.
+  8. Only the veterinarian assigned to the adoption sees the edit option.
+  9. Meets CT1 to CT4.
+
+### HU50 – Delete a follow-up
+
+* **Description:** As a veterinarian, I want to delete a follow-up registered by mistake so that the pet's record stays correct.
+* **Acceptance criteria:**
+  1. Pressing delete opens a confirmation with the follow-up's date that warns the action cannot be undone.
+  2. If it is deleted (204), a confirmation is shown and the follow-up disappears from the adoption's list.
+  3. If the adoption has been returned, "A follow-up of a returned adoption cannot be deleted, in order to maintain traceability" is shown. The front disables the action for those adoptions.
+  4. If the follow-up or the adoption does not exist, "Follow-up not found" or "Adoption not found" is shown. If the ids are not valid, "Follow-up id is not valid" or "Adoption id is not valid" is shown. If the follow-up does not belong to the adoption, "The follow-up is not associated with the adoption" is shown.
+  5. Only the veterinarian assigned to the adoption sees the delete option.
+  6. Meets CT1 to CT4.
+
+## Photo
+
+### HU51 – Upload a pet photo
+
+* **Description:** As a shelter administrator, I want to upload photos to a pet's profile so that adopters can see how the pet looks.
+* **Acceptance criteria:**
+  1. From the pet's profile (HU08) or the inventory (HU09), the form asks for the image file, which is required and marked as such. A short caption is optional.
+  2. Only JPG and PNG images up to the allowed maximum size are accepted. The front checks both before sending. If the backend rejects the file, "Photo format is not valid" or "Photo exceeds the maximum allowed size" is shown next to the field.
+  3. A preview of the image is shown before saving, and several photos can be added in one go.
+  4. The photo is linked to the pet (the front sends `pet.id`). If the pet does not exist, the 404 "The pet with the given id was not found" is shown.
+  5. If the file is missing, "Photo file cannot be null or empty" is shown.
+  6. When created (201), a confirmation is shown and the photo appears in the pet's gallery (HU52).
+  7. Only the administrator of the pet's shelter sees the upload option.
+  8. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Upload of a pet photo.
+  2. Confirmation of upload.
+  3. Error in upload.
+
+### HU52 – View a pet's photo gallery
+
+* **Description:** As an adopter, I want to view all the photos of a pet so that I can get to know it better before adopting.
+* **Acceptance criteria:**
+  1. The pet's photos are shown as a gallery, with the most recent one first and the option to open each one in a larger size.
+  2. Each photo shows its caption, if it has one, and the upload date.
+  3. If the pet has no photos, "This pet has no photos yet" is shown and the page does not break.
+  4. If the pet does not exist, the 404 "The pet with the given id was not found" is shown. If the id is not valid, "Pet id is not valid" is shown.
+  5. The administrator also sees the actions upload (HU51) and delete (HU55).
+  6. Any role can view the gallery.
+  7. Meets CT1 to CT4.
+
+### HU53 – Update an adopted pet's photo
+
+* **Description:** As an adopter, I want to upload updated photos of my adopted pet so that the shelter and the veterinarian can see how it is doing.
+* **Acceptance criteria:**
+  1. From the adoption detail (HU37), the form is the same as in HU51: image file required, caption optional, with the same format and size validations.
+  2. The photo is linked to the adopted pet and marked as uploaded by the adopter, so it can be told apart from the shelter's photos in the gallery.
+  3. Photos can only be uploaded for adoptions with the status "Active". Otherwise, "Photos can only be uploaded for an active adoption" is shown. The upload option is hidden for returned adoptions.
+  4. An adopter can only upload photos for their own adopted pets. Otherwise, the backend message is shown.
+  5. If the adoption does not exist, the 404 "Adoption not found" is shown. If the id is not valid, "Adoption id is not valid" is shown.
+  6. When created (201), a confirmation is shown and the photo appears in the pet's gallery (HU52). The shelter and the assigned veterinarian can see it.
+  7. Only the adopter of the adoption sees the upload option.
+  8. Meets CT1 to CT4.
+
+### HU54 – Upload shelter photos
+
+* **Description:** As a shelter administrator, I want to upload photos of my shelter's premises so that visitors can get to know the facilities.
+* **Acceptance criteria:**
+  1. From the shelter's detail (HU03), the form is the same as in HU51: image file required, caption optional, with the same format and size validations.
+  2. The photo is linked to the shelter (the front sends `shelter.id`). If the shelter does not exist, the 404 "Shelter not found" is shown. If the id is not valid, "Shelter id is not valid" is shown.
+  3. When created (201), a confirmation is shown and the photo appears in a "Premises" section of the shelter's detail (HU03).
+  4. If the shelter has no photos, that section shows "This shelter has no photos yet".
+  5. Only the administrator of the shelter sees the upload option.
+  6. Meets CT1 to CT4.
+
+### HU55 – Delete a photo
+
+* **Description:** As a shelter administrator, I want to delete a photo that is outdated or inappropriate so that only relevant images appear on the platform.
+* **Acceptance criteria:**
+  1. Pressing delete opens a confirmation with a preview of the photo that warns the action cannot be undone.
+  2. If it is deleted (204), a confirmation is shown and the photo disappears from the gallery.
+  3. If it is the only photo of a pet offered for adoption, "A pet offered for adoption must keep at least one photo" is shown.
+  4. The administrator can delete any photo of their shelter or of its pets, including the ones uploaded by adopters (HU53).
+  5. If the photo does not exist, the 404 "Photo not found" is shown. If the id is not valid, "Photo id is not valid" is shown.
+  6. Only the shelter administrator sees the delete option.
+  7. Meets CT1 to CT4.
+
+## TrialCohabitation
+
+> A trial cohabitation is created when the shelter approves a request (HU33). That is why this module has no create story. Its status can be "Scheduled", "Active", "Successful", "Returned" or "Cancelled".
+
+### HU56 – View my trial cohabitations
+
+* **Description:** As an adopter, I want to view my trial cohabitations, including their dates and status, so that I know what is pending.
+* **Acceptance criteria:**
+  1. Only the trial cohabitations of the authenticated adopter are listed. Each one shows the pet's name, the shelter, the start date, the end date and the status.
+  2. The status is shown with text and not only color: "Scheduled", "Active", "Successful", "Returned" or "Cancelled".
+  3. The list is sorted by start date, most recent first. An optional status filter is available.
+  4. If the adopter has no trial cohabitations, "You have no trial cohabitations yet" is shown, with a link to my requests (HU30). If the filter matches none, "No trial cohabitations found with that status" and a button to clear it are shown.
+  5. Selecting a trial cohabitation opens its detail (HU58).
+  6. If the adopter does not exist, the 404 "Adopter not found" is shown.
+  7. Only the adopter can access this view.
+  8. Meets CT1 to CT4.
+
+### HU57 – View my shelter's trial cohabitations
+
+* **Description:** As a shelter administrator, I want to view the trial cohabitations of my shelter's pets, filtered by status and pet, so that I can follow them up.
+* **Acceptance criteria:**
+  1. Only the trial cohabitations of pets of the administrator's shelter are listed. Each one shows the adopter, the pet, the start date, the end date and the status.
+  2. There are two optional filters, status (scheduled, active, successful, returned, cancelled or all) and pet, which can be combined. A trial cohabitation must meet every filter provided.
+  3. Active ones are shown first, then the rest sorted by start date.
+  4. If the shelter has no trial cohabitations, "Your shelter has no trial cohabitations yet" is shown. If the filters match none, "No trial cohabitations found with those filters" and a button to clear them are shown.
+  5. Each row offers view detail (HU58) and, for the successful ones that do not have an adoption yet, register adoption (HU35).
+  6. The screen needs to know which shelter belongs to the administrator from the authenticated user.
+  7. Only the shelter administrator can access this view.
+  8. Meets CT1 to CT4.
+
+### HU58 – View trial cohabitation details
+
+* **Description:** As an adopter or shelter administrator, I want to view a trial cohabitation's details so that I know the pet, the period and the conditions to follow.
+* **Acceptance criteria:**
+  1. The pet (with a link to its profile, HU08), the adopter, the shelter, the start date, the end date, the status and the originating request (link to HU32) are shown.
+  2. The shelter's return policy is shown, because the pet can only be returned if it is observed. If the shelter has not defined one, "The shelter has not defined a return policy" is shown.
+  3. If the trial cohabitation ended in a return, the return date and reason are shown, when they exist. If it ended successfully and an adoption was registered, a link to it (HU37) is shown.
+  4. An adopter can only view their own trial cohabitations and an administrator only those of their shelter. Otherwise, the backend message is shown.
+  5. If the trial cohabitation does not exist, the 404 "Trial cohabitation not found" is shown. If the id is not valid, "Trial cohabitation id is not valid" is shown.
+  6. The adopter also sees the actions finish (HU59) and cancel (HU60) when the status allows them.
+  7. Meets CT1 to CT4.
+
+### HU59 – Finish a trial cohabitation
+
+* **Description:** As an adopter, I want to decide at the end of the trial period whether to continue with the adoption or return the pet so that the process is formally closed.
+* **Acceptance criteria:**
+  1. The finish option is shown only for trial cohabitations with the status "Active". The form asks for the decision, which is required: "Continue with the adoption" or "Return the pet". A comment is optional, and the reason is required only if the pet is returned.
+  2. The decision can only be registered once the end date has been reached. Otherwise, "The trial cohabitation period has not ended yet" is shown.
+  3. If the adopter continues (200), the status becomes "Successful". The shelter's administrator receives a notification so that they can register the adoption (HU35).
+  4. If the adopter returns the pet (200), the status becomes "Returned" and the pet's profile is updated automatically to be available for adoption again. The pet's history keeps this trial cohabitation and its return.
+  5. If the shelter's return policy is not observed, "The return of the pet does not comply with the shelter's policy" is shown and the trial cohabitation stays active.
+  6. If the trial cohabitation is not active, "Only active trial cohabitations can be finished" is shown and the list is refreshed.
+  7. If the decision is missing, "Decision cannot be null or empty" is shown next to the field. If a return has no reason, "Return reason cannot be null or empty" is shown.
+  8. If the trial cohabitation does not exist, the 404 "Trial cohabitation not found" is shown. If the id is not valid, "Trial cohabitation id is not valid" is shown.
+  9. Only the adopter of the trial cohabitation sees the finish option, and both decisions ask for confirmation.
+  10. Meets CT1 to CT4.
+* **Mock ups:**
+  1. Decision at the end of the trial cohabitation.
+  2. Confirmation of the decision.
+  3. Error when finishing.
+
+### HU60 – Cancel a trial cohabitation
+
+* **Description:** As an adopter, I want to cancel a trial cohabitation that has not started so that the pet becomes available for other adopters.
+* **Acceptance criteria:**
+  1. Pressing cancel opens a confirmation with the pet's name and the start date that warns the action cannot be undone.
+  2. If it is cancelled (200), a confirmation is shown, the status becomes "Cancelled" and the trial cohabitation stays in the adopter's list (HU56) for traceability. The pet becomes available again.
+  3. Only trial cohabitations with the status "Scheduled" can be cancelled. Otherwise, "Only scheduled trial cohabitations can be cancelled" is shown. The front hides the action for the rest, since an active one must be finished (HU59).
+  4. The shelter's administrator is notified of the cancellation.
+  5. If the trial cohabitation does not exist, the 404 "Trial cohabitation not found" is shown. If the id is not valid, "Trial cohabitation id is not valid" is shown.
+  6. Only the adopter who owns the trial cohabitation sees the cancel option.
+  7. Meets CT1 to CT4.
+
