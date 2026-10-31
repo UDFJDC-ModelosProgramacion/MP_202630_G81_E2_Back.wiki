@@ -442,25 +442,38 @@ These criteria apply to every story. Each story references them as CT1 to CT4.
 </blockquote>
 <h2>MedicalEvent</h2>
 
-ID | Name | Summary | Details | Reviews
--- | -- | -- | -- | --
-HU23 | Register a medical event | As a veterinarian, I want to register a medical event in a pet's history so that its health history stays up to date. | Isabella Nossa | (pending)
-HU24 | View a pet's medical history | As an adopter, I want to view a pet's medical history so that I know its health background before adopting. | Isabella Nossa | (pending)
-HU25 | View medical event details | As a veterinarian, I want to view the full details of a medical event so that I can review what was done. | Isabella Nossa | (pending)
-HU26 | Edit a medical event | As a veterinarian, I want to edit a medical event so that I can correct or complete its information. | Isabella Nossa | (pending)
-HU27 | Delete a medical event | As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct. | Isabella Nossa | (pending)
-HU28 | View medical events with filters | As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly. | Isabella Nossa | (pending)
+**MedicalEvent**
 
-<p><strong>MedicalEvent</strong></p>
+| ID | Name | Summary | Details | Reviews |
+|----|------|---------|---------|---------|
+| HU23 | Register a medical event | As a veterinarian, I want to register a medical event in a pet's history so that its health history stays up to date. | Isabella Nossa | (pending) |
+| HU24 | View a pet's medical history | As an adopter, I want to view a pet's medical history so that I know its health background before adopting. | Isabella Nossa | (pending) |
+| HU25 | View medical event details | As a veterinarian, I want to view the full details of a medical event so that I can review what was done. | Isabella Nossa | (pending) |
+| HU26 | Edit a medical event | As a veterinarian, I want to edit a medical event so that I can correct or complete its information. | Isabella Nossa | (pending) |
+| HU27 | Delete a medical event | As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct. | Isabella Nossa | (pending) |
+| HU28 | View medical events with filters | As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly. | Isabella Nossa | (pending) |
 
-ID | Name | Summary | Details | Reviews
--- | -- | -- | -- | --
-HU23 | Register a medical event | As a veterinarian, I want to register a medical event in a pet's history so that its health history stays up to date. | Isabella Nossa | (pending)
-HU24 | View a pet's medical history | As an adopter, I want to view a pet's medical history so that I know its health background before adopting. | Isabella Nossa | (pending)
-HU25 | View medical event details | As a veterinarian, I want to view the full details of a medical event so that I can review what was done. | Isabella Nossa | (pending)
-HU26 | Edit a medical event | As a veterinarian, I want to edit a medical event so that I can correct or complete its information. | Isabella Nossa | (pending)
-HU27 | Delete a medical event | As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct. | Isabella Nossa | (pending)
-HU28 | View medical events with filters | As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly. | Isabella Nossa | (pending)
+**TrialCohabitationRequest**
+
+| ID | Name | Summary | Details | Reviews |
+|----|------|---------|---------|---------|
+| HU29 | Submit a trial cohabitation request | As an adopter, I want to request a trial cohabitation with a pet so that I can check our compatibility before adopting. | Isabella Nossa | (pending) |
+| HU30 | View my trial cohabitation requests | As an adopter, I want to see my trial cohabitation requests and their status so that I can follow up on them. | Isabella Nossa | (pending) |
+| HU31 | View the requests received by my shelter | As a shelter administrator, I want to see the trial cohabitation requests for my shelter's pets, filtered by status and pet, so that I can manage them. | Isabella Nossa | (pending) |
+| HU32 | View trial cohabitation request details | As an adopter or shelter administrator, I want to view a request's details so that I know its status and context. | Isabella Nossa | (pending) |
+| HU33 | Approve or reject a trial cohabitation request | As a shelter administrator, I want to approve or reject a request so that the adopter knows whether the trial can start. | Isabella Nossa | (pending) |
+| HU34 | Cancel a trial cohabitation request | As an adopter, I want to cancel a request that has not been answered so that I can withdraw if I change my mind. | Isabella Nossa | (pending) |
+
+**Adoption**
+
+| ID | Name | Summary | Details | Reviews |
+|----|------|---------|---------|---------|
+| HU35 | Register an adoption | As a shelter administrator, I want to register the adoption of a pet after a successful trial cohabitation so that the process is formally completed. | Isabella Nossa | (pending) |
+| HU36 | View my adoptions | As an adopter, I want to view the pets I have adopted so that I can keep track of them. | Isabella Nossa | (pending) |
+| HU37 | View adoption details | As an adopter or shelter administrator, I want to view an adoption's details so that I know its data and status. | Isabella Nossa | (pending) |
+| HU38 | View my shelter's adoptions with filters | As a shelter administrator, I want to view my shelter's adoptions filtered by adopter, pet and date so that I can review its adoption history. | Isabella Nossa | (pending) |
+| HU39 | Edit an adoption | As a shelter administrator, I want to edit an adoption's observations so that its record stays accurate. | Isabella Nossa | (pending) |
+| HU40 | Delete an adoption | As a shelter administrator, I want to delete an adoption registered by mistake so that the pet becomes available again. | Isabella Nossa | (pending) |
 
 </body></html><!--EndFragment-->
 </body>
