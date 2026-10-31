@@ -451,7 +451,20 @@ HU26 | Edit a medical event | As a veterinarian, I want to edit a medical event 
 HU27 | Delete a medical event | As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct. | Isabella Nossa | (pending)
 HU28 | View medical events with filters | As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly. | Isabella Nossa | (pending)
 
+<p><strong>MedicalEvent</strong></p>
 
+ID | Name | Summary | Details | Reviews
+-- | -- | -- | -- | --
+HU23 | Register a medical event | As a veterinarian, I want to register a medical event in a pet's history so that its health history stays up to date. | Isabella Nossa | (pending)
+HU24 | View a pet's medical history | As an adopter, I want to view a pet's medical history so that I know its health background before adopting. | Isabella Nossa | (pending)
+HU25 | View medical event details | As a veterinarian, I want to view the full details of a medical event so that I can review what was done. | Isabella Nossa | (pending)
+HU26 | Edit a medical event | As a veterinarian, I want to edit a medical event so that I can correct or complete its information. | Isabella Nossa | (pending)
+HU27 | Delete a medical event | As a shelter administrator, I want to delete a medical event registered by mistake so that the pet's history is correct. | Isabella Nossa | (pending)
+HU28 | View medical events with filters | As a veterinarian, I want to filter medical events by pet, type and date so that I can find a specific event quickly. | Isabella Nossa | (pending)
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 <hr>
 <h1>User Stories Detail: MedicalEvent, TrialCohabitationRequest, Adoption</h1>
 <p><strong>Detailed by:</strong> Isabella Nossa<br>
